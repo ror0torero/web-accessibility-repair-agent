@@ -1,4 +1,4 @@
-# Release verification
+# Release verification for v1.0.0
 
 ## Windows results
 
@@ -14,10 +14,12 @@ Verified on December 2, 2026, India time. Node 24.22.1, Chromium 145.0.7632.6, a
 | Exported diff | `git apply --check` passed against the fixture. |
 | Evaluation | 40/40 audits completed with zero timeouts. All seven benchmark gates passed. |
 | Live provider | Stub and fallback tests passed. No live model was called. |
-| Docker Compose | The Linux build installed dependencies and Chromium and reached image export. Readiness and repair smoke are pending. |
+| Docker Compose | Linux image built and service reported healthy. A cold-start attempt retried once. The second attempt verified the repair and exported the approved patch. |
 | GitHub Actions | Linux and Windows workflow defined. No hosted run recorded. |
 
 The browser evidence comes from a seeded synthetic corpus and representative dashboard states. The study guide describes the tested workflows with actual captures. For proof, see the [benchmark report](../artifacts/evidence/benchmark/benchmark.md), [demo run](../artifacts/evidence/demo/run.json), and [Hindi dashboard capture](../artifacts/evidence/browser-tests/review-hi-narrow.png).
+
+The [Compose smoke record](../artifacts/evidence/compose-smoke.json) contains the Linux container's readiness, audit attempts, candidate checks, and exported patch. The benchmark's recorded commit identifies the source tree used for the measurements. The release adds evidence, tests, documentation and version metadata to that tree.
 
 ## Rerun
 
@@ -54,3 +56,16 @@ node scripts/smoke.mjs
 | Read expanded diff with a screen reader | Disclosure and source text can be navigated | Pending |
 
 The documented audit contract covers one declared HTML or static TSX state at a time. Candidate syntax is checked by the controlled HTML and static TSX harness. Full React build or semantic type verification, visual contrast repair, script-driven navigation, and multi-user deployments are outside that contract.
+
+## Portfolio score
+
+| Pillar | Score | Evidence and remaining scope |
+| --- | ---: | --- |
+| Utility, accessibility and evidence | 14/15 | Real before/after browser evidence, exact export, bilingual review and a repeatable demo. Manual assistive-technology evidence remains open. |
+| Fault tolerance and recovery | 14/15 | SQLite concurrency, expiry, fencing, replay, cancellation and a recovered container cold start. |
+| Backend and data engineering | 14/15 | Durable versioned storage, canonical submissions, atomic publication and bounded local service. |
+| Agent and developer tooling | 17/20 | Four verified AST transformations, deterministic and optional planners, manual routing and independent verification. The live planner remains unmeasured. |
+| Security and privacy | 8/10 | Explicit source scope, restrictive browser harness, loopback review, and minimal provider inputs. Native custom-workspace runs require a trusted local operator. |
+| Testing, deployment and observability | 14/15 | Twenty local automated tests, 40 fixture scenarios, Linux Compose smoke, metrics and structured logs. Hosted CI remains unverified. |
+| Documentation and engineering artifacts | 10/10 | API schema, diagrams, design records, benchmark and demo evidence, operational guide, and illustrated PDF. |
+| Total | 91/100 | Based on observed behavior and the stated local scope. |

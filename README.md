@@ -62,6 +62,8 @@ Run `git apply` from the audited workspace when you are satisfied with the diff.
 
 The local suite runs on Node 24 without package downloads. The recorded benchmark completed all 40 synthetic cases. On the held-out split, nine of nine repairable cases verified, two regressions were blocked, and all five manual-review cases and four clean controls had their expected disposition. [Measured report](artifacts/evidence/benchmark/benchmark.md) · [Raw benchmark](artifacts/evidence/benchmark/benchmark.json) · [Demo proof](artifacts/evidence/demo/run.json) · [Release record](docs/release.md)
 
+The [illustrated study guide](docs/Web-Accessibility-Repair-Agent-Study-Guide.pdf) walks through the source mapping, real screenshots, failure evidence, and interview questions.
+
 ## Design and limitations
 
 The dashboard is HTML, CSS and small browser modules. Node's HTTP server and schema guards keep the loopback API lightweight. A dedicated worker owns browser tasks, while SQLite WAL and lease fencing protect the job and evidence records. [Architecture](docs/architecture.md) · [Operational guide](docs/operations.md) · [API description](docs/openapi.json) · [Design records](docs/decisions.md)

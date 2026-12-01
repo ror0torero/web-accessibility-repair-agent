@@ -1,0 +1,140 @@
+{
+  "ranAt": "2026-12-01T21:19:33.248Z",
+  "readiness": {
+    "ready": true,
+    "sqlite": true,
+    "worker": true,
+    "browserInstalled": true
+  },
+  "jobId": "b19cb251-915d-41a4-9035-cc9b2178be5a",
+  "chromium": "145.0.7632.6",
+  "axe": "4.11.1",
+  "checks": [
+    {
+      "name": "source-syntax",
+      "passed": true,
+      "evidence": "The staged source parses within the supported source contract."
+    },
+    {
+      "name": "scan-parity",
+      "passed": true,
+      "evidence": "145.0.7632.6 / axe 4.11.1"
+    },
+    {
+      "name": "target-cleared",
+      "passed": true,
+      "evidence": "label at field"
+    },
+    {
+      "name": "no-new-violations",
+      "passed": true,
+      "evidence": "0 new axe violations."
+    },
+    {
+      "name": "protected-elements",
+      "passed": true,
+      "evidence": "Declared elements retain visibility, text, disabled state and tab order membership."
+    },
+    {
+      "name": "browser-errors",
+      "passed": true,
+      "evidence": "0 candidate and 0 baseline browser errors."
+    },
+    {
+      "name": "target-behavior",
+      "passed": true,
+      "evidence": "Visible label: Email address. Label click focuses input: true"
+    }
+  ],
+  "patchHash": "e70d77062abd00d590ba1fb024e6b988352cad176f8a4bd51170a1125b5122be",
+  "patch": "diff --git a/label.html b/label.html\n--- a/label.html\n+++ b/label.html\n@@ -7,7 +7,7 @@\n <body>\n <main>\n <h1>Accessibility fixture</h1>\n-<label id=\"caption\">Email address</label>\n+<label id=\"caption\" for=\"field\">Email address</label>\n <input id=\"field\" type=\"email\">\n </main>\n </body>\n",
+  "job": {
+    "id": "b19cb251-915d-41a4-9035-cc9b2178be5a",
+    "request": {
+      "workspace": "fixtures",
+      "route": "/label",
+      "state": "default",
+      "viewport": "desktop",
+      "planner": "deterministic"
+    },
+    "state": "completed",
+    "attempt": 2,
+    "createdAt": 1796159954652,
+    "finishedAt": 1796159973163,
+    "nextAttemptAt": null,
+    "error": null,
+    "replayOf": null,
+    "attempts": [
+      {
+        "n": 1,
+        "startedAt": 1796159954772,
+        "finishedAt": 1796159967206,
+        "outcome": "stage_runtime_failure",
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "fixtures/label",
+            "outcome": "completed",
+            "ms": 159
+          },
+          {
+            "stage": "audit",
+            "input": "/label default",
+            "outcome": "failed",
+            "ms": 12164
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "startedAt": 1796159967691,
+        "finishedAt": 1796159973163,
+        "outcome": "completed",
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "fixtures/label",
+            "outcome": "completed",
+            "ms": 30
+          },
+          {
+            "stage": "audit",
+            "input": "/label default",
+            "outcome": "completed",
+            "ms": 2296
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 3
+          },
+          {
+            "stage": "plan",
+            "input": "1 registry proposals",
+            "outcome": "completed",
+            "ms": 1
+          },
+          {
+            "stage": "stage",
+            "input": "associate-label 04ff9335379c68609b545d80",
+            "outcome": "completed",
+            "ms": 27
+          },
+          {
+            "stage": "verify",
+            "input": "dd746be122a882e569522742",
+            "outcome": "completed",
+            "ms": 2895
+          },
+          {
+            "stage": "review",
+            "input": "1 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ]
+      }
+    ]
+  }
+}
