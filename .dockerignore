@@ -1,0 +1,7 @@
+.git
+.github
+node_modules
+.browsers
+.a11y-data
+artifacts
+.env*

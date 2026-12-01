@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web Accessibility Repair Agent</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-text="skip">Skip to main content</a>
+  <header><div class="shell heading">
+    <h1 data-text="title">Web Accessibility Repair Agent</h1>
+    <div><label for="language" data-text="language">Language</label>
+      <select id="language"><option value="en" lang="en">English</option><option value="hi" lang="hi">हिन्दी</option></select>
+    </div>
+  </div></header>
+  <main class="shell" id="main">
+    <p id="announcement" role="status" aria-live="polite" aria-atomic="true"></p>
+    <div class="layout">
+      <div class="sidebar">
+        <section aria-labelledby="start-title">
+          <h2 id="start-title" data-text="newAudit">New audit</h2>
+          <form id="audit">
+            <label for="workspace" data-text="workspace">Workspace</label><select id="workspace" required></select>
+            <label for="route" data-text="route">Route, state and viewport</label><select id="route" required></select>
+            <label for="planner" data-text="planner">Planner</label>
+            <select id="planner"><option value="deterministic" data-text="deterministic">Deterministic</option><option value="optional" data-text="optional">Optional provider</option></select>
+            <button type="submit" data-text="run">Run audit</button>
+          </form>
+        </section>
+        <section aria-labelledby="history-title">
+          <h2 id="history-title" data-text="history">Recent audits</h2>
+          <ul id="history"></ul>
+          <button type="button" id="refresh" data-text="refresh">Refresh</button>
+        </section>
+      </div>
+      <section aria-labelledby="evidence-title">
+        <h2 id="evidence-title" tabindex="-1" data-text="evidence">Review evidence</h2>
+        <div id="review"><p data-text="start">Run a seeded example or select a recent audit.</p></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

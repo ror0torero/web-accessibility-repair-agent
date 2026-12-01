@@ -1,0 +1,37 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #172538;
+  background: #f5f7fc;
+  line-height: 1.55;
+  --line: #c7d2e3;
+  --link: #164d96;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { background: #e8eef8; border-bottom: 1px solid var(--line); }
+.shell { width: min(100% - 2rem, 72rem); margin-inline: auto; }
+.heading { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; padding-block: 1.2rem; }
+h1 { margin: 0; font-size: clamp(1.45rem, 4vw, 2rem); }
+h2 { font-size: 1.2rem; margin-top: 0; }
+.layout { display: grid; grid-template-columns: minmax(12rem, 1fr) minmax(0, 2.5fr); gap: 1.25rem; padding-bottom: 2rem; }
+section { background: #fff; border: 1px solid var(--line); border-radius: .65rem; padding: 1.15rem; min-width: 0; }
+.sidebar { display: grid; align-content: start; gap: 1rem; min-width: 0; }
+form { display: grid; gap: .4rem; }
+select, button { font: inherit; min-height: 2.75rem; border-radius: .4rem; max-width: 100%; }
+select { color: #172538; background: white; padding: .3rem; border: 1px solid #667894; }
+button { color: white; background: #204b81; padding: .35rem .7rem; border: 1px solid #204b81; cursor: pointer; }
+form button { margin-top: .6rem; justify-self: start; }
+button:disabled { color: #495870; background: #e8eef8; border-color: #667894; cursor: default; }
+a, summary { color: var(--link); }
+summary { cursor: pointer; }
+:focus-visible { outline: 3px solid #a23604; outline-offset: 3px; }
+.skip { position: absolute; top: .4rem; left: .4rem; transform: translateY(-150%); background: #fff; padding: .5rem; }
+.skip:focus { transform: translateY(0); }
+#announcement { min-height: 1.6rem; }
+article { border-top: 1px solid var(--line); margin-top: 1rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-block: .7rem; }
+pre { background: #edf2fa; white-space: pre-wrap; padding: .8rem; border-radius: .35rem; }
+h3, h4, p, li, pre, summary { overflow-wrap: anywhere; }
+details { margin-block: .7rem; }
+@media (max-width: 48rem) { .layout { grid-template-columns: minmax(0, 1fr); } }

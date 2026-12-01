@@ -1,0 +1,20 @@
+services:
+  agent:
+    build: .
+    init: true
+    environment:
+      A11Y_TRUSTED_CONTAINER: "1"
+      A11Y_DATA: /data
+    ports:
+      - "127.0.0.1:4317:4317"
+    shm_size: 256mb
+    volumes:
+      - evidence:/data
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:4317/ready').then(r => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
+      interval: 3s
+      timeout: 4s
+      retries: 20
+
+volumes:
+  evidence:

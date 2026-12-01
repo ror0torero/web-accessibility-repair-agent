@@ -1,0 +1,26 @@
+{
+  "name": "web-accessibility-repair-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=24.12.0 <25"},
+  "scripts": {
+    "start": "node src/start.ts",
+    "cli": "node src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "node scripts/lint.mjs",
+    "test": "node --test test/store.test.ts test/workspace.test.ts test/planner.test.ts test/api.test.ts",
+    "test:browser": "node --test test/browser.test.ts",
+    "demo": "node src/demo.ts",
+    "evaluate": "node src/evaluate.ts"
+  },
+  "dependencies": {
+    "axe-core": "4.11.1",
+    "parse5": "7.3.0",
+    "playwright": "1.58.2",
+    "typescript": "5.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1"
+  }
+}
