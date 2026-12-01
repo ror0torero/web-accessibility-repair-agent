@@ -1,0 +1,17 @@
+{
+  "routes": [
+    {
+      "route": "/",
+      "file": "index.html",
+      "state": "details-open",
+      "viewport": "desktop",
+      "intents": [
+        {
+          "action": "associate-label",
+          "target": "field",
+          "reference": "caption"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "routes": [
+    {
+      "route": "/label",
+      "file": "label.html",
+      "state": "default",
+      "viewport": "desktop",
+      "intents": [
+        {
+          "action": "associate-label",
+          "target": "field",
+          "reference": "caption"
+        }
+      ]
+    },
+    {
+      "route": "/ambiguous",
+      "file": "ambiguous.html",
+      "state": "default",
+      "viewport": "desktop",
+      "intents": [
+        {
+          "action": "associate-label",
+          "target": "field",
+          "reference": "caption"
+        }
+      ]
+    },
+    {
+      "route": "/blocked",
+      "file": "blocked.html",
+      "state": "default",
+      "viewport": "desktop",
+      "intents": [
+        {
+          "action": "name-button",
+          "target": "command",
+          "reference": "wording",
+          "name": "Save settings"
+        }
+      ]
+    },
+    {
+      "route": "/language",
+      "file": "language.html",
+      "state": "default",
+      "viewport": "desktop",
+      "language": "hi",
+      "intents": [
+        {
+          "action": "set-language",
+          "target": "document"
+        }
+      ]
+    },
+    {
+      "route": "/native",
+      "file": "native.tsx",
+      "state": "default",
+      "viewport": "desktop",
+      "intents": [
+        {
+          "action": "native-button",
+          "target": "trigger",
+          "reference": "caption",
+          "name": "Review order"
+        }
+      ]
+    },
+    {
+      "route": "/name",
+      "file": "name.html",
+      "state": "default",
+      "viewport": "desktop",
+      "intents": [
+        {
+          "action": "name-button",
+          "target": "command",
+          "reference": "wording",
+          "name": "Save record"
+        }
+      ]
+    },
+    {
+      "route": "/details",
+      "file": "details.html",
+      "state": "details-open",
+      "viewport": "desktop",
+      "intents": [
+        {
+          "action": "associate-label",
+          "target": "field",
+          "reference": "caption"
+        }
+      ]
+    },
+    {
+      "route": "/clean",
+      "file": "clean.html",
+      "state": "default",
+      "viewport": "desktop",
+      "intents": []
+    }
+  ]
+}

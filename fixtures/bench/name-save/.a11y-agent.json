@@ -1,0 +1,18 @@
+{
+  "routes": [
+    {
+      "route": "/",
+      "file": "index.html",
+      "state": "default",
+      "viewport": "desktop",
+      "intents": [
+        {
+          "action": "name-button",
+          "target": "command",
+          "reference": "wording",
+          "name": "Save record"
+        }
+      ]
+    }
+  ]
+}

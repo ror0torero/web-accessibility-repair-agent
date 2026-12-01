@@ -1,0 +1,18 @@
+{
+  "routes": [
+    {
+      "route": "/",
+      "file": "index.html",
+      "state": "default",
+      "viewport": "narrow",
+      "intents": [
+        {
+          "action": "name-button",
+          "target": "command",
+          "reference": "wording",
+          "name": "Update preferences"
+        }
+      ]
+    }
+  ]
+}

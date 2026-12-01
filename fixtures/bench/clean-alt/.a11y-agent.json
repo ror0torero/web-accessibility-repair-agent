@@ -1,0 +1,11 @@
+{
+  "routes": [
+    {
+      "route": "/",
+      "file": "index.html",
+      "state": "default",
+      "viewport": "desktop",
+      "intents": []
+    }
+  ]
+}

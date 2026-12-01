@@ -1,0 +1,17 @@
+{
+  "routes": [
+    {
+      "route": "/",
+      "file": "index.html",
+      "state": "default",
+      "viewport": "desktop",
+      "language": "hi",
+      "intents": [
+        {
+          "action": "set-language",
+          "target": "document"
+        }
+      ]
+    }
+  ]
+}

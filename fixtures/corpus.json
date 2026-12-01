@@ -1,0 +1,842 @@
+{
+  "version": "1.0.0",
+  "cases": [
+    {
+      "id": "label-email",
+      "split": "development",
+      "expected": {
+        "disposition": "verified",
+        "findings": [
+          "label"
+        ],
+        "action": "associate-label"
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": [
+          {
+            "action": "associate-label",
+            "target": "field",
+            "reference": "caption"
+          }
+        ]
+      }
+    },
+    {
+      "id": "label-search",
+      "split": "development",
+      "expected": {
+        "disposition": "verified",
+        "findings": [
+          "label"
+        ],
+        "action": "associate-label"
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": [
+          {
+            "action": "associate-label",
+            "target": "field",
+            "reference": "caption"
+          }
+        ]
+      }
+    },
+    {
+      "id": "label-text-tsx",
+      "split": "development",
+      "expected": {
+        "disposition": "verified",
+        "findings": [
+          "label"
+        ],
+        "action": "associate-label"
+      },
+      "route": {
+        "route": "/",
+        "file": "page.tsx",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": [
+          {
+            "action": "associate-label",
+            "target": "field",
+            "reference": "caption"
+          }
+        ]
+      }
+    },
+    {
+      "id": "name-save",
+      "split": "development",
+      "expected": {
+        "disposition": "verified",
+        "findings": [
+          "button-name"
+        ],
+        "action": "name-button"
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": [
+          {
+            "action": "name-button",
+            "target": "command",
+            "reference": "wording",
+            "name": "Save record"
+          }
+        ]
+      }
+    },
+    {
+      "id": "name-print-tsx",
+      "split": "development",
+      "expected": {
+        "disposition": "verified",
+        "findings": [
+          "button-name"
+        ],
+        "action": "name-button"
+      },
+      "route": {
+        "route": "/",
+        "file": "page.tsx",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": [
+          {
+            "action": "name-button",
+            "target": "command",
+            "reference": "wording",
+            "name": "Print record"
+          }
+        ]
+      }
+    },
+    {
+      "id": "language-en",
+      "split": "development",
+      "expected": {
+        "disposition": "verified",
+        "findings": [
+          "html-has-lang"
+        ],
+        "action": "set-language"
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "desktop",
+        "language": "en",
+        "intents": [
+          {
+            "action": "set-language",
+            "target": "document"
+          }
+        ]
+      }
+    },
+    {
+      "id": "native-run",
+      "split": "development",
+      "expected": {
+        "disposition": "verified",
+        "findings": [
+          "aria-command-name"
+        ],
+        "action": "native-button"
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": [
+          {
+            "action": "native-button",
+            "target": "trigger",
+            "reference": "caption",
+            "name": "Start import"
+          }
+        ]
+      }
+    },
+    {
+      "id": "manual-alt",
+      "split": "development",
+      "expected": {
+        "disposition": "manual",
+        "findings": [
+          "image-alt"
+        ]
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": []
+      }
+    },
+    {
+      "id": "manual-button-no-intent",
+      "split": "development",
+      "expected": {
+        "disposition": "manual",
+        "findings": [
+          "button-name"
+        ]
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": []
+      }
+    },
+    {
+      "id": "manual-missing-id",
+      "split": "development",
+      "expected": {
+        "disposition": "manual",
+        "findings": [
+          "label"
+        ]
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": []
+      }
+    },
+    {
+      "id": "manual-lang-no-intent",
+      "split": "development",
+      "expected": {
+        "disposition": "manual",
+        "findings": [
+          "html-has-lang"
+        ]
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": []
+      }
+    },
+    {
+      "id": "manual-literal-tsx",
+      "split": "development",
+      "expected": {
+        "disposition": "manual",
+        "findings": [
+          "button-name"
+        ]
+      },
+      "route": {
+        "route": "/",
+        "file": "page.tsx",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": []
+      }
+    },
+    {
+      "id": "manual-dynamic-tsx",
+      "split": "development",
+      "expected": {
+        "disposition": "manual",
+        "findings": [
+          "button-name"
+        ]
+      },
+      "route": {
+        "route": "/",
+        "file": "page.tsx",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": [
+          {
+            "action": "name-button",
+            "target": "unnamed",
+            "reference": "missing",
+            "name": "Open"
+          }
+        ]
+      }
+    },
+    {
+      "id": "clean-explicit",
+      "split": "development",
+      "expected": {
+        "disposition": "clean",
+        "findings": []
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": []
+      }
+    },
+    {
+      "id": "clean-alt",
+      "split": "development",
+      "expected": {
+        "disposition": "clean",
+        "findings": []
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": []
+      }
+    },
+    {
+      "id": "clean-link",
+      "split": "development",
+      "expected": {
+        "disposition": "clean",
+        "findings": []
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": []
+      }
+    },
+    {
+      "id": "clean-button-tsx",
+      "split": "development",
+      "expected": {
+        "disposition": "clean",
+        "findings": []
+      },
+      "route": {
+        "route": "/",
+        "file": "page.tsx",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": []
+      }
+    },
+    {
+      "id": "clean-output",
+      "split": "development",
+      "expected": {
+        "disposition": "clean",
+        "findings": []
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": []
+      }
+    },
+    {
+      "id": "blocked-visibility",
+      "split": "development",
+      "expected": {
+        "disposition": "blocked",
+        "findings": [
+          "button-name"
+        ],
+        "action": "name-button",
+        "failingCheck": "protected-elements"
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": [
+          {
+            "action": "name-button",
+            "target": "command",
+            "reference": "wording",
+            "name": "Save settings"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blocked-new-rule",
+      "split": "development",
+      "expected": {
+        "disposition": "blocked",
+        "findings": [
+          "button-name"
+        ],
+        "action": "name-button",
+        "failingCheck": "no-new-violations"
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": [
+          {
+            "action": "name-button",
+            "target": "command",
+            "reference": "wording",
+            "name": "Continue"
+          }
+        ]
+      }
+    },
+    {
+      "id": "label-phone",
+      "split": "evaluation",
+      "expected": {
+        "disposition": "verified",
+        "findings": [
+          "label"
+        ],
+        "action": "associate-label"
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "narrow",
+        "intents": [
+          {
+            "action": "associate-label",
+            "target": "field",
+            "reference": "caption"
+          }
+        ]
+      }
+    },
+    {
+      "id": "label-url-tsx",
+      "split": "evaluation",
+      "expected": {
+        "disposition": "verified",
+        "findings": [
+          "label"
+        ],
+        "action": "associate-label"
+      },
+      "route": {
+        "route": "/",
+        "file": "page.tsx",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": [
+          {
+            "action": "associate-label",
+            "target": "field",
+            "reference": "caption"
+          }
+        ]
+      }
+    },
+    {
+      "id": "label-details",
+      "split": "evaluation",
+      "expected": {
+        "disposition": "verified",
+        "findings": [
+          "label"
+        ],
+        "action": "associate-label"
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "details-open",
+        "viewport": "desktop",
+        "intents": [
+          {
+            "action": "associate-label",
+            "target": "field",
+            "reference": "caption"
+          }
+        ]
+      }
+    },
+    {
+      "id": "name-download",
+      "split": "evaluation",
+      "expected": {
+        "disposition": "verified",
+        "findings": [
+          "button-name"
+        ],
+        "action": "name-button"
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": [
+          {
+            "action": "name-button",
+            "target": "command",
+            "reference": "wording",
+            "name": "Download archive"
+          }
+        ]
+      }
+    },
+    {
+      "id": "name-copy-tsx",
+      "split": "evaluation",
+      "expected": {
+        "disposition": "verified",
+        "findings": [
+          "button-name"
+        ],
+        "action": "name-button"
+      },
+      "route": {
+        "route": "/",
+        "file": "page.tsx",
+        "state": "default",
+        "viewport": "narrow",
+        "intents": [
+          {
+            "action": "name-button",
+            "target": "command",
+            "reference": "wording",
+            "name": "Copy link"
+          }
+        ]
+      }
+    },
+    {
+      "id": "language-hi",
+      "split": "evaluation",
+      "expected": {
+        "disposition": "verified",
+        "findings": [
+          "html-has-lang"
+        ],
+        "action": "set-language"
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "desktop",
+        "language": "hi",
+        "intents": [
+          {
+            "action": "set-language",
+            "target": "document"
+          }
+        ]
+      }
+    },
+    {
+      "id": "language-en-tsx",
+      "split": "evaluation",
+      "expected": {
+        "disposition": "verified",
+        "findings": [
+          "html-has-lang"
+        ],
+        "action": "set-language"
+      },
+      "route": {
+        "route": "/",
+        "file": "page.tsx",
+        "state": "default",
+        "viewport": "desktop",
+        "language": "en",
+        "intents": [
+          {
+            "action": "set-language",
+            "target": "document"
+          }
+        ]
+      }
+    },
+    {
+      "id": "native-review-tsx",
+      "split": "evaluation",
+      "expected": {
+        "disposition": "verified",
+        "findings": [
+          "aria-command-name"
+        ],
+        "action": "native-button"
+      },
+      "route": {
+        "route": "/",
+        "file": "page.tsx",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": [
+          {
+            "action": "native-button",
+            "target": "trigger",
+            "reference": "caption",
+            "name": "Review order"
+          }
+        ]
+      }
+    },
+    {
+      "id": "native-reload",
+      "split": "evaluation",
+      "expected": {
+        "disposition": "verified",
+        "findings": [
+          "aria-command-name"
+        ],
+        "action": "native-button"
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "narrow",
+        "intents": [
+          {
+            "action": "native-button",
+            "target": "trigger",
+            "reference": "caption",
+            "name": "Reload records"
+          }
+        ]
+      }
+    },
+    {
+      "id": "manual-alt-tsx",
+      "split": "evaluation",
+      "expected": {
+        "disposition": "manual",
+        "findings": [
+          "image-alt"
+        ]
+      },
+      "route": {
+        "route": "/",
+        "file": "page.tsx",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": []
+      }
+    },
+    {
+      "id": "manual-label-ambiguous",
+      "split": "evaluation",
+      "expected": {
+        "disposition": "manual",
+        "findings": [
+          "label"
+        ]
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": [
+          {
+            "action": "associate-label",
+            "target": "field",
+            "reference": "caption"
+          }
+        ]
+      }
+    },
+    {
+      "id": "manual-duplicate-target",
+      "split": "evaluation",
+      "expected": {
+        "disposition": "manual",
+        "findings": [
+          "button-name"
+        ]
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": [
+          {
+            "action": "name-button",
+            "target": "command",
+            "reference": "wording",
+            "name": "Save"
+          }
+        ]
+      }
+    },
+    {
+      "id": "manual-semantic-no-intent",
+      "split": "evaluation",
+      "expected": {
+        "disposition": "manual",
+        "findings": [
+          "aria-command-name"
+        ]
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": []
+      }
+    },
+    {
+      "id": "manual-link",
+      "split": "evaluation",
+      "expected": {
+        "disposition": "manual",
+        "findings": [
+          "link-name"
+        ]
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": []
+      }
+    },
+    {
+      "id": "clean-label-wrapped-tsx",
+      "split": "evaluation",
+      "expected": {
+        "disposition": "clean",
+        "findings": []
+      },
+      "route": {
+        "route": "/",
+        "file": "page.tsx",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": []
+      }
+    },
+    {
+      "id": "clean-drilldown-closed",
+      "split": "evaluation",
+      "expected": {
+        "disposition": "clean",
+        "findings": []
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": []
+      }
+    },
+    {
+      "id": "clean-control-name",
+      "split": "evaluation",
+      "expected": {
+        "disposition": "clean",
+        "findings": []
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "narrow",
+        "intents": []
+      }
+    },
+    {
+      "id": "clean-lang",
+      "split": "evaluation",
+      "expected": {
+        "disposition": "clean",
+        "findings": []
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": []
+      }
+    },
+    {
+      "id": "blocked-visibility-heldout",
+      "split": "evaluation",
+      "expected": {
+        "disposition": "blocked",
+        "findings": [
+          "button-name"
+        ],
+        "action": "name-button",
+        "failingCheck": "protected-elements"
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "narrow",
+        "intents": [
+          {
+            "action": "name-button",
+            "target": "command",
+            "reference": "wording",
+            "name": "Update preferences"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blocked-new-rule-heldout",
+      "split": "evaluation",
+      "expected": {
+        "disposition": "blocked",
+        "findings": [
+          "button-name"
+        ],
+        "action": "name-button",
+        "failingCheck": "no-new-violations"
+      },
+      "route": {
+        "route": "/",
+        "file": "index.html",
+        "state": "default",
+        "viewport": "desktop",
+        "intents": [
+          {
+            "action": "name-button",
+            "target": "command",
+            "reference": "wording",
+            "name": "Confirm changes"
+          }
+        ]
+      }
+    }
+  ]
+}

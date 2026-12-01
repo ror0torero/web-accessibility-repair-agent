@@ -1,0 +1,17 @@
+{
+  "routes": [
+    {
+      "route": "/",
+      "file": "page.tsx",
+      "state": "default",
+      "viewport": "desktop",
+      "intents": [
+        {
+          "action": "associate-label",
+          "target": "field",
+          "reference": "caption"
+        }
+      ]
+    }
+  ]
+}

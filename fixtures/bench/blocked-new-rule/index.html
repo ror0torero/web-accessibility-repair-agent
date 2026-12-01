@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Accessibility fixture</title>
+<style>#revealed { display: none; } #command[aria-labelledby] ~ #revealed { display: inline-block; }</style>
+</head>
+<body>
+<main>
+<h1>Accessibility fixture</h1>
+<p id="wording">Continue</p>
+<button type="button" id="command"></button>
+<button id="revealed" type="button"></button>
+</main>
+</body>
+</html>

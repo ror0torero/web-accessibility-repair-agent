@@ -1,0 +1,18 @@
+{
+  "routes": [
+    {
+      "route": "/",
+      "file": "index.html",
+      "state": "default",
+      "viewport": "desktop",
+      "intents": [
+        {
+          "action": "native-button",
+          "target": "trigger",
+          "reference": "caption",
+          "name": "Start import"
+        }
+      ]
+    }
+  ]
+}

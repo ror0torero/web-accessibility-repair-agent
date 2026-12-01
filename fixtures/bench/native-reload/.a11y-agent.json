@@ -1,0 +1,18 @@
+{
+  "routes": [
+    {
+      "route": "/",
+      "file": "index.html",
+      "state": "default",
+      "viewport": "narrow",
+      "intents": [
+        {
+          "action": "native-button",
+          "target": "trigger",
+          "reference": "caption",
+          "name": "Reload records"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "routes": [
+    {
+      "route": "/",
+      "file": "page.tsx",
+      "state": "default",
+      "viewport": "desktop",
+      "language": "en",
+      "intents": [
+        {
+          "action": "set-language",
+          "target": "document"
+        }
+      ]
+    }
+  ]
+}
