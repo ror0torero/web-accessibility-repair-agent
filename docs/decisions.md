@@ -12,7 +12,7 @@ HTML is parsed with parse5 offsets. The TypeScript AST provides TSX ranges and a
 
 The baseline and each candidate use the same declared state, viewport, browser and scanner versions. Independent mandatory checks look for target resolution, new violations, browser errors, protected-element changes and intended behavior. A clean target check alone cannot authorize export. The renderer blocks workspace scripts using a restrictive CSP, intercepts browser network requests and blocks service workers and WebSocket connections. Chromium sandboxing is enabled for native workspace audits.
 
-The fixture-only container and first-party Linux CI run without Chromium's internal sandbox to accommodate runner namespace restrictions. Compose uses a non-root process and exposes its port only on host loopback. This mode serves first-party fixtures. See [Playwright’s Docker documentation](https://playwright.dev/docs/docker).
+The container, first-party Linux CI and explicitly selected Windows fixture mode run without Chromium's internal sandbox to accommodate nested sandbox restrictions. Compose uses a non-root process and exposes its port only on host loopback. These modes serve first-party fixtures. See [Playwright’s Docker documentation](https://playwright.dev/docs/docker).
 
 ## ADR 4. SQLite coordinates a single-machine queue
 

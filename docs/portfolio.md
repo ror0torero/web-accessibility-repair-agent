@@ -3,10 +3,10 @@
 ## Resume bullets supported by local tests
 
 - Built a local TypeScript service for accessibility repair review, with a transactional SQLite job queue, bounded retries, idempotent submissions and lease fencing. Verified concurrency and stale-worker handling with integration tests.
-- Designed a workspace-scoped, AST-based patch workflow and a bilingual review dashboard. Added 40 labeled HTML and TSX cases for regression, ambiguity and clean-control evaluation.
-- Implemented expiring patch approval and exact-diff export over a loopback API, with integration tests that exercised stale-source invalidation and verified decision history.
+- Built an AST-based patch workflow and bilingual review dashboard using axe-core and Playwright. In a 40-case synthetic benchmark, verified every held-out repairable case (9/9) and blocked both held-out regression candidates.
+- Implemented expiring approval and exact-diff export over a loopback API. Verified that changing the source after a successful Chromium repair invalidated the approved patch.
 
-The project was implemented with Codex assistance. Be prepared to explain the implementation choices and verify the behavior yourself. Use the release record for evidence of completed browser runs and measured benchmark results before adding those claims to a resume.
+The project was implemented with Codex assistance. Use the [release record](release.md) and [measured benchmark](../artifacts/evidence/benchmark/benchmark.md) when preparing to explain these claims.
 
 ## 60-second pitch
 

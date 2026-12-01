@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "jobId": "da6eec2a-5740-449d-8c6f-5e7d7bd3a01b",
+  "attempt": 1,
+  "request": {
+    "workspace": "fixtures",
+    "route": "/ambiguous",
+    "state": "default",
+    "viewport": "desktop",
+    "planner": "deterministic"
+  },
+  "createdAt": "2026-12-01T21:06:43.783Z",
+  "baselineHash": "c6dc37f47103c31b3da30886001f66f95ffae88b5e84b954e9bd605c413e5a41",
+  "baseline": {
+    "route": "/ambiguous",
+    "state": "default",
+    "viewport": "desktop",
+    "axeVersion": "4.11.1",
+    "browserVersion": "145.0.7632.6",
+    "findings": [
+      {
+        "id": "1d92e55cffb8f1f57d34976d",
+        "rule": "label",
+        "impact": "critical",
+        "summary": "Form elements must have labels",
+        "target": [
+          "#field"
+        ],
+        "html": "<input id=\"field\">",
+        "elementId": "field",
+        "domId": "field",
+        "wcag": [
+          "1.3.1",
+          "4.1.2"
+        ],
+        "locations": [
+          {
+            "file": "ambiguous.html",
+            "start": 221,
+            "end": 239,
+            "line": 10
+          },
+          {
+            "file": "ambiguous.html",
+            "start": 153,
+            "end": 185,
+            "line": 10
+          },
+          {
+            "file": "ambiguous.html",
+            "start": 185,
+            "end": 221,
+            "line": 10
+          }
+        ],
+        "disposition": "manual",
+        "nextStep": "Choose the intended visible reference from the matching source elements."
+      }
+    ],
+    "incomplete": [],
+    "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - text: NameNickname\n  - textbox",
+    "runtimeErrors": []
+  },
+  "candidates": [],
+  "steps": [
+    {
+      "stage": "inspect",
+      "input": "fixtures/ambiguous",
+      "outcome": "completed",
+      "ms": 9
+    },
+    {
+      "stage": "audit",
+      "input": "/ambiguous default",
+      "outcome": "completed",
+      "ms": 1626
+    },
+    {
+      "stage": "map",
+      "input": "1 findings",
+      "outcome": "completed",
+      "ms": 0
+    },
+    {
+      "stage": "plan",
+      "input": "0 registry proposals",
+      "outcome": "completed",
+      "ms": 0
+    },
+    {
+      "stage": "review",
+      "input": "0 candidate outcomes",
+      "outcome": "completed",
+      "ms": 0
+    }
+  ],
+  "planner": "deterministic",
+  "plannerNote": "Rule registry order.",
+  "manualEvidence": [],
+  "sourceWarnings": [],
+  "decisions": {}
+}

@@ -80,7 +80,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: compose-smoke
-          path: compose.log
+          path: |
+            compose.log
+            artifacts/local/compose-smoke.json
           if-no-files-found: ignore
       - if: always()
         run: docker compose down --volumes

@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "jobId": "9be60f4d-f030-4c77-a6f0-33237eeadae9",
+  "attempt": 1,
+  "request": {
+    "workspace": "fixtures",
+    "route": "/blocked",
+    "state": "default",
+    "viewport": "desktop",
+    "planner": "deterministic"
+  },
+  "createdAt": "2026-12-01T21:06:45.662Z",
+  "baselineHash": "3738ce691123e59f704facae6d8172d28199fb5c56c064376aa1208d75db426d",
+  "baseline": {
+    "route": "/blocked",
+    "state": "default",
+    "viewport": "desktop",
+    "axeVersion": "4.11.1",
+    "browserVersion": "145.0.7632.6",
+    "findings": [
+      {
+        "id": "3071f64cabb59a1f1d053c66",
+        "rule": "button-name",
+        "impact": "critical",
+        "summary": "Buttons must have discernible text",
+        "target": [
+          "#command"
+        ],
+        "html": "<button type=\"button\" id=\"command\"></button>",
+        "elementId": "command",
+        "domId": "command",
+        "wcag": [
+          "4.1.2"
+        ],
+        "locations": [
+          {
+            "file": "blocked.html",
+            "start": 255,
+            "end": 299,
+            "line": 12
+          }
+        ],
+        "disposition": "candidate"
+      }
+    ],
+    "incomplete": [],
+    "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: Save settings\n  - button\n  - button \"Get help\"",
+    "runtimeErrors": []
+  },
+  "candidates": [
+    {
+      "id": "7fa0843deac87cdf30cc8d68",
+      "action": "name-button",
+      "findingId": "3071f64cabb59a1f1d053c66",
+      "file": "blocked.html",
+      "patch": "diff --git a/blocked.html b/blocked.html\n--- a/blocked.html\n+++ b/blocked.html\n@@ -9,7 +9,7 @@\n <main>\n <h1>Accessibility fixture</h1>\n <p id=\"wording\">Save settings</p>\n-<button type=\"button\" id=\"command\"></button>\n+<button type=\"button\" id=\"command\" aria-labelledby=\"wording\"></button>\n <button id=\"help\" type=\"button\" data-preserve>Get help</button>\n </main>\n </body>\n",
+      "patchHash": "a999dab9feb92791b726fb9fa943d408c187716abd07357b831a40e9bb452916",
+      "planner": "deterministic",
+      "status": "blocked",
+      "changed": {
+        "route": "/blocked",
+        "state": "default",
+        "viewport": "desktop",
+        "axeVersion": "4.11.1",
+        "browserVersion": "145.0.7632.6",
+        "findings": [],
+        "incomplete": [],
+        "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: Save settings\n  - button \"Save settings\"",
+        "runtimeErrors": []
+      },
+      "checks": [
+        {
+          "name": "source-syntax",
+          "passed": true,
+          "evidence": "The staged source parses within the supported source contract."
+        },
+        {
+          "name": "scan-parity",
+          "passed": true,
+          "evidence": "145.0.7632.6 / axe 4.11.1"
+        },
+        {
+          "name": "target-cleared",
+          "passed": true,
+          "evidence": "button-name at command"
+        },
+        {
+          "name": "no-new-violations",
+          "passed": true,
+          "evidence": "0 new axe violations."
+        },
+        {
+          "name": "protected-elements",
+          "passed": false,
+          "evidence": "Declared elements retain visibility, text, disabled state and tab order membership."
+        },
+        {
+          "name": "browser-errors",
+          "passed": true,
+          "evidence": "0 candidate and 0 baseline browser errors."
+        },
+        {
+          "name": "target-behavior",
+          "passed": true,
+          "evidence": "Computed name: Save settings. The button participates in tab order."
+        }
+      ],
+      "added": []
+    }
+  ],
+  "steps": [
+    {
+      "stage": "inspect",
+      "input": "fixtures/blocked",
+      "outcome": "completed",
+      "ms": 12
+    },
+    {
+      "stage": "audit",
+      "input": "/blocked default",
+      "outcome": "completed",
+      "ms": 1578
+    },
+    {
+      "stage": "map",
+      "input": "1 findings",
+      "outcome": "completed",
+      "ms": 1
+    },
+    {
+      "stage": "plan",
+      "input": "1 registry proposals",
+      "outcome": "completed",
+      "ms": 0
+    },
+    {
+      "stage": "stage",
+      "input": "name-button 3071f64cabb59a1f1d053c66",
+      "outcome": "completed",
+      "ms": 24
+    },
+    {
+      "stage": "verify",
+      "input": "7fa0843deac87cdf30cc8d68",
+      "outcome": "completed",
+      "ms": 1374
+    },
+    {
+      "stage": "review",
+      "input": "1 candidate outcomes",
+      "outcome": "completed",
+      "ms": 0
+    }
+  ],
+  "planner": "deterministic",
+  "plannerNote": "Rule registry order.",
+  "manualEvidence": [],
+  "sourceWarnings": [],
+  "decisions": {
+    "7fa0843deac87cdf30cc8d68": {
+      "decision": "rejected",
+      "actor": "local-reviewer",
+      "created_at": 1796159208835,
+      "patch_hash": "a999dab9feb92791b726fb9fa943d408c187716abd07357b831a40e9bb452916",
+      "verification_hash": "032a4e488e3440a7511e785c15559db3f4370891a4adf8b5d9a20ba5dda276be"
+    }
+  }
+}

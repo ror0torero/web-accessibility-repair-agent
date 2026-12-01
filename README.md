@@ -17,6 +17,8 @@ Open [the dashboard](http://127.0.0.1:4317). Run **/label** and compare the cand
 
 Run `npm.cmd run demo` for a disposable end-to-end rehearsal. It exercises the same HTTP API, captures screenshots and JSON reports on success, and reopens the reports after stopping and restarting the service. The demo can operate without internet after setup.
 
+If Chromium's internal sandbox cannot start inside an already restricted environment, set `$env:A11Y_FIRST_PARTY_FIXTURES = '1'` for the seeded demo, benchmark or browser tests. This mode excludes additional workspaces when starting the dashboard. Remove the variable before auditing your own workspace.
+
 ## Audit your own source
 
 Create `.a11y-agent.json` in a directory you own. Register the directory at startup. Each route needs a source file and can declare the repair intent.
@@ -58,7 +60,7 @@ Run `git apply` from the audited workspace when you are satisfied with the diff.
 | `npm.cmd run demo` | Reports, screenshots and an approved patch under `artifacts/local/demo` |
 | `npm.cmd run evaluate` | 40 fixture cases, run metadata, metrics and pass/fail gates under `artifacts/local/benchmark` |
 
-The workspace test suite runs without package downloads. See the [release record](docs/release.md) for observed results and open checks. See the [benchmark method](docs/benchmark.md) for the frozen case split and denominators.
+The local suite runs on Node 24 without package downloads. The recorded benchmark completed all 40 synthetic cases. On the held-out split, nine of nine repairable cases verified, two regressions were blocked, and all five manual-review cases and four clean controls had their expected disposition. [Measured report](artifacts/evidence/benchmark/benchmark.md) · [Raw benchmark](artifacts/evidence/benchmark/benchmark.json) · [Demo proof](artifacts/evidence/demo/run.json) · [Release record](docs/release.md)
 
 ## Design and limitations
 

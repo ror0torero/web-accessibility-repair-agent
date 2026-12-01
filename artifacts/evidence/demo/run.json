@@ -1,0 +1,11 @@
+{
+  "success": true,
+  "jobs": {
+    "/label": "045ed2c4-0f8a-4384-a136-8377bfa92c83",
+    "/ambiguous": "da6eec2a-5740-449d-8c6f-5e7d7bd3a01b",
+    "/blocked": "9be60f4d-f030-4c77-a6f0-33237eeadae9"
+  },
+  "reopenedWithoutWorker": true,
+  "verifiedDiffExported": true,
+  "blockedApprovalRejected": true
+}

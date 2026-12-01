@@ -1,0 +1,12 @@
+diff --git a/label.html b/label.html
+--- a/label.html
++++ b/label.html
+@@ -7,7 +7,7 @@
+ <body>
+ <main>
+ <h1>Accessibility fixture</h1>
+-<label id="caption">Email address</label>
++<label id="caption" for="field">Email address</label>
+ <input id="field" type="email">
+ </main>
+ </body>

@@ -22,6 +22,8 @@ Stop the process before archiving the database or rotating its data directory. P
 
 Compose publishes 127.0.0.1:4317 and uses bundled fixtures. The container’s low-privilege user owns the data volume. `A11Y_TRUSTED_CONTAINER=1` changes network binding inside the container, excludes additional workspaces at startup, and disables the Chromium sandbox for first-party fixtures. Leave it unset for native local audits.
 
+`A11Y_FIRST_PARTY_FIXTURES=1` keeps the native service on loopback and permits fixture-only reproduction in a managed Windows shell where Chromium's internal sandbox cannot create a renderer. Use the normal sandboxed launch for your own workspaces. No browser mode changes the report's scope or makes it a conformance assessment.
+
 ## Optional planner
 
 Set `A11Y_PLANNER_URL` to your HTTPS adapter and `A11Y_PLANNER_TOKEN` in the process environment. The optional planner sends a JSON object with schema version 1 and a bounded list of `{id,action,rule}` options. An adapter returns `{"ids":["one-allowed-id"]}`. An empty list requests manual review. The adapter receives no source snippets, credentials beyond its bearer token, page text, or workspace path. Use a provider endpoint you control and choose the optional planner for the run. A missing key, timeout, invalid response or provider failure uses the deterministic planner. Core verification and CI use no provider.

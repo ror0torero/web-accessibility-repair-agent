@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "jobId": "045ed2c4-0f8a-4384-a136-8377bfa92c83",
+  "attempt": 1,
+  "request": {
+    "workspace": "fixtures",
+    "route": "/label",
+    "state": "default",
+    "viewport": "desktop",
+    "planner": "deterministic"
+  },
+  "createdAt": "2026-12-01T21:06:35.174Z",
+  "baselineHash": "3b6c26dd3359665f38ae8dd9946c7c0dacdef64cbe1802a3bdc947522af7e791",
+  "baseline": {
+    "route": "/label",
+    "state": "default",
+    "viewport": "desktop",
+    "axeVersion": "4.11.1",
+    "browserVersion": "145.0.7632.6",
+    "findings": [
+      {
+        "id": "04ff9335379c68609b545d80",
+        "rule": "label",
+        "impact": "critical",
+        "summary": "Form elements must have labels",
+        "target": [
+          "#field"
+        ],
+        "html": "<input id=\"field\" type=\"email\">",
+        "elementId": "field",
+        "domId": "field",
+        "wcag": [
+          "1.3.1",
+          "4.1.2"
+        ],
+        "locations": [
+          {
+            "file": "label.html",
+            "start": 195,
+            "end": 226,
+            "line": 11
+          }
+        ],
+        "disposition": "candidate"
+      }
+    ],
+    "incomplete": [],
+    "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - text: Email address\n  - textbox",
+    "runtimeErrors": []
+  },
+  "candidates": [
+    {
+      "id": "e9e0081ccb8d2b1792e73070",
+      "action": "associate-label",
+      "findingId": "04ff9335379c68609b545d80",
+      "file": "label.html",
+      "patch": "diff --git a/label.html b/label.html\n--- a/label.html\n+++ b/label.html\n@@ -7,7 +7,7 @@\n <body>\n <main>\n <h1>Accessibility fixture</h1>\n-<label id=\"caption\">Email address</label>\n+<label id=\"caption\" for=\"field\">Email address</label>\n <input id=\"field\" type=\"email\">\n </main>\n </body>\n",
+      "patchHash": "e70d77062abd00d590ba1fb024e6b988352cad176f8a4bd51170a1125b5122be",
+      "planner": "deterministic",
+      "status": "verified",
+      "changed": {
+        "route": "/label",
+        "state": "default",
+        "viewport": "desktop",
+        "axeVersion": "4.11.1",
+        "browserVersion": "145.0.7632.6",
+        "findings": [],
+        "incomplete": [],
+        "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - text: Email address\n  - textbox \"Email address\"",
+        "runtimeErrors": []
+      },
+      "checks": [
+        {
+          "name": "source-syntax",
+          "passed": true,
+          "evidence": "The staged source parses within the supported source contract."
+        },
+        {
+          "name": "scan-parity",
+          "passed": true,
+          "evidence": "145.0.7632.6 / axe 4.11.1"
+        },
+        {
+          "name": "target-cleared",
+          "passed": true,
+          "evidence": "label at field"
+        },
+        {
+          "name": "no-new-violations",
+          "passed": true,
+          "evidence": "0 new axe violations."
+        },
+        {
+          "name": "protected-elements",
+          "passed": true,
+          "evidence": "Declared elements retain visibility, text, disabled state and tab order membership."
+        },
+        {
+          "name": "browser-errors",
+          "passed": true,
+          "evidence": "0 candidate and 0 baseline browser errors."
+        },
+        {
+          "name": "target-behavior",
+          "passed": true,
+          "evidence": "Visible label: Email address. Label click focuses input: true"
+        }
+      ],
+      "added": []
+    }
+  ],
+  "steps": [
+    {
+      "stage": "inspect",
+      "input": "fixtures/label",
+      "outcome": "completed",
+      "ms": 25
+    },
+    {
+      "stage": "audit",
+      "input": "/label default",
+      "outcome": "completed",
+      "ms": 2923
+    },
+    {
+      "stage": "map",
+      "input": "1 findings",
+      "outcome": "completed",
+      "ms": 1
+    },
+    {
+      "stage": "plan",
+      "input": "1 registry proposals",
+      "outcome": "completed",
+      "ms": 1
+    },
+    {
+      "stage": "stage",
+      "input": "associate-label 04ff9335379c68609b545d80",
+      "outcome": "completed",
+      "ms": 25
+    },
+    {
+      "stage": "verify",
+      "input": "e9e0081ccb8d2b1792e73070",
+      "outcome": "completed",
+      "ms": 1939
+    },
+    {
+      "stage": "review",
+      "input": "1 candidate outcomes",
+      "outcome": "completed",
+      "ms": 0
+    }
+  ],
+  "planner": "deterministic",
+  "plannerNote": "Rule registry order.",
+  "manualEvidence": [],
+  "sourceWarnings": [],
+  "decisions": {
+    "e9e0081ccb8d2b1792e73070": {
+      "decision": "approved",
+      "actor": "local-reviewer",
+      "created_at": 1796159208810,
+      "patch_hash": "e70d77062abd00d590ba1fb024e6b988352cad176f8a4bd51170a1125b5122be",
+      "verification_hash": "9b0c127391f8726d24006cdb6386acb9adc27b35dd2ef24b42256355871d7a5f"
+    }
+  }
+}

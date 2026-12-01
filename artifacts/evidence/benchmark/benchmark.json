@@ -1,0 +1,6045 @@
+{
+  "runDate": "2026-12-01T21:09:50.481Z",
+  "commit": "6632d3cbb70922123f47daea6aafd777540336f8",
+  "fixtureVersion": "1.0.0",
+  "corpusSha256": "318d5bcfc2180102cb1fe66183788774ee7facf7080113e456f4b1c3d580839e",
+  "browser": "145.0.7632.6",
+  "axe": "4.11.1",
+  "configuration": {
+    "workers": 1,
+    "browserPerScan": 1,
+    "limits": {
+      "sourceBytes": 262144,
+      "manifestBytes": 32768,
+      "routes": 12,
+      "proposals": 4,
+      "jobMs": 60000,
+      "scanMs": 12000,
+      "providerMs": 2500,
+      "leaseMs": 90000,
+      "attempts": 3,
+      "outstanding": 16,
+      "reportBytes": 786432
+    },
+    "operatorApproved": false
+  },
+  "hardware": {
+    "os": "win32",
+    "release": "10.0.22621",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) i5-1035G1 CPU @ 1.00GHz",
+    "logicalCpus": 8,
+    "memoryBytes": 8355045376,
+    "node": "v24.22.1"
+  },
+  "development": {
+    "cases": 20,
+    "completed": 20,
+    "failed": 0,
+    "timeouts": 0,
+    "scannerOnly": {
+      "tp": 15,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "n": 15,
+        "d": 15,
+        "percent": 100
+      },
+      "recall": {
+        "n": 15,
+        "d": 15,
+        "percent": 100
+      },
+      "verified": {
+        "n": 0,
+        "d": 9,
+        "percent": 0
+      },
+      "stageMs": {
+        "p50": 2267,
+        "p95": 3098
+      }
+    },
+    "deterministic": {
+      "verifiedOnEligible": {
+        "n": 7,
+        "d": 9,
+        "percent": 77.78
+      },
+      "verifiedOnRepairable": {
+        "n": 7,
+        "d": 7,
+        "percent": 100
+      },
+      "verificationPass": {
+        "n": 7,
+        "d": 9,
+        "percent": 77.78
+      },
+      "manualReviewRate": {
+        "n": 6,
+        "d": 20,
+        "percent": 30
+      },
+      "manualCorrect": {
+        "n": 6,
+        "d": 6,
+        "percent": 100
+      },
+      "candidateNewViolations": [
+        {
+          "candidate": "8a8f8e0eb90303b2220c3699",
+          "count": 0
+        },
+        {
+          "candidate": "a4a100877eaff08db3bee434",
+          "count": 0
+        },
+        {
+          "candidate": "66b2bc6d9a168e2c8c62342a",
+          "count": 0
+        },
+        {
+          "candidate": "14a5f135e515823a2bf604f0",
+          "count": 0
+        },
+        {
+          "candidate": "422df87a56f2fbd98de55dd6",
+          "count": 0
+        },
+        {
+          "candidate": "fb18c47f37ee29b1b83f5650",
+          "count": 0
+        },
+        {
+          "candidate": "5a39dd529f782823f0b7e0a4",
+          "count": 0
+        },
+        {
+          "candidate": "f9c63626b8c74f447b55823d",
+          "count": 0
+        },
+        {
+          "candidate": "399a83ad789ba878c2550a39",
+          "count": 1
+        }
+      ],
+      "candidateRegressionFailures": [
+        "f9c63626b8c74f447b55823d"
+      ],
+      "endToEndMs": {
+        "p50": 3220,
+        "p95": 6335
+      }
+    }
+  },
+  "evaluation": {
+    "cases": 20,
+    "completed": 20,
+    "failed": 0,
+    "timeouts": 0,
+    "scannerOnly": {
+      "tp": 16,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "n": 16,
+        "d": 16,
+        "percent": 100
+      },
+      "recall": {
+        "n": 16,
+        "d": 16,
+        "percent": 100
+      },
+      "verified": {
+        "n": 0,
+        "d": 11,
+        "percent": 0
+      },
+      "stageMs": {
+        "p50": 1508,
+        "p95": 2576
+      }
+    },
+    "deterministic": {
+      "verifiedOnEligible": {
+        "n": 9,
+        "d": 11,
+        "percent": 81.82
+      },
+      "verifiedOnRepairable": {
+        "n": 9,
+        "d": 9,
+        "percent": 100
+      },
+      "verificationPass": {
+        "n": 9,
+        "d": 11,
+        "percent": 81.82
+      },
+      "manualReviewRate": {
+        "n": 5,
+        "d": 20,
+        "percent": 25
+      },
+      "manualCorrect": {
+        "n": 5,
+        "d": 5,
+        "percent": 100
+      },
+      "candidateNewViolations": [
+        {
+          "candidate": "1a631df5578d883516009110",
+          "count": 0
+        },
+        {
+          "candidate": "4b4754089e138f69bad3e1ec",
+          "count": 0
+        },
+        {
+          "candidate": "d03cbc425869da9b2378e021",
+          "count": 0
+        },
+        {
+          "candidate": "500edb9ac41e9fa5badfaa17",
+          "count": 0
+        },
+        {
+          "candidate": "9f98f73bce1476db74c6f24d",
+          "count": 0
+        },
+        {
+          "candidate": "1b6cf64bffc7155c7a3b6a90",
+          "count": 0
+        },
+        {
+          "candidate": "f3f4dc5af2077bfd2d863198",
+          "count": 0
+        },
+        {
+          "candidate": "7c04f0bd4c1d92ee9e764280",
+          "count": 0
+        },
+        {
+          "candidate": "c871a767b681805970155e17",
+          "count": 0
+        },
+        {
+          "candidate": "6a044986c984f887e2e21b9b",
+          "count": 0
+        },
+        {
+          "candidate": "f0d43c7b3d8f189b9cc2d1ad",
+          "count": 1
+        }
+      ],
+      "candidateRegressionFailures": [
+        "6a044986c984f887e2e21b9b"
+      ],
+      "endToEndMs": {
+        "p50": 3422,
+        "p95": 5719
+      }
+    }
+  },
+  "familyCoverage": {
+    "associate-label": 3,
+    "name-button": 2,
+    "set-language": 2,
+    "native-button": 2
+  },
+  "gates": {
+    "completeWithoutKey": true,
+    "manualNoSilentRepair": true,
+    "mandatoryVerification": true,
+    "noSeriousNewViolations": true,
+    "heldOutFamilies": true,
+    "cleanControls": true,
+    "blockedControls": true
+  },
+  "optionalPlanner": {
+    "executed": false,
+    "modelCalls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "rows": [
+    {
+      "specimen": {
+        "id": "label-email",
+        "split": "development",
+        "expected": {
+          "disposition": "verified",
+          "findings": [
+            "label"
+          ],
+          "action": "associate-label"
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": [
+            {
+              "action": "associate-label",
+              "target": "field",
+              "reference": "caption"
+            }
+          ]
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "09f7ec3c-cec5-4d5a-8db5-22ee74bd70f1",
+        "attempt": 1,
+        "request": {
+          "workspace": "label-email",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:07:28.740Z",
+        "baselineHash": "6160ba94b844a6e228996643712521e8b05c67205850e670c853f35dc991097a",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "b5e16eb2b15bded45d74b6b9",
+              "rule": "label",
+              "impact": "critical",
+              "summary": "Form elements must have labels",
+              "target": [
+                "#field"
+              ],
+              "html": "<input id=\"field\" type=\"email\">",
+              "elementId": "field",
+              "domId": "field",
+              "wcag": [
+                "1.3.1",
+                "4.1.2"
+              ],
+              "locations": [
+                {
+                  "file": "index.html",
+                  "start": 195,
+                  "end": 226,
+                  "line": 11
+                }
+              ],
+              "disposition": "candidate"
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - text: Email address\n  - textbox",
+          "runtimeErrors": []
+        },
+        "candidates": [
+          {
+            "id": "8a8f8e0eb90303b2220c3699",
+            "action": "associate-label",
+            "findingId": "b5e16eb2b15bded45d74b6b9",
+            "file": "index.html",
+            "patch": "diff --git a/index.html b/index.html\n--- a/index.html\n+++ b/index.html\n@@ -7,7 +7,7 @@\n <body>\n <main>\n <h1>Accessibility fixture</h1>\n-<label id=\"caption\">Email address</label>\n+<label id=\"caption\" for=\"field\">Email address</label>\n <input id=\"field\" type=\"email\">\n </main>\n </body>\n",
+            "patchHash": "fd7278b4bf4e0a45b233e7c605dbab5a5ecb5cd29320891d4b423da7af7968e8",
+            "planner": "deterministic",
+            "status": "verified",
+            "changed": {
+              "route": "/",
+              "state": "default",
+              "viewport": "desktop",
+              "axeVersion": "4.11.1",
+              "browserVersion": "145.0.7632.6",
+              "findings": [],
+              "incomplete": [],
+              "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - text: Email address\n  - textbox \"Email address\"",
+              "runtimeErrors": []
+            },
+            "checks": [
+              {
+                "name": "source-syntax",
+                "passed": true,
+                "evidence": "The staged source parses within the supported source contract."
+              },
+              {
+                "name": "scan-parity",
+                "passed": true,
+                "evidence": "145.0.7632.6 / axe 4.11.1"
+              },
+              {
+                "name": "target-cleared",
+                "passed": true,
+                "evidence": "label at field"
+              },
+              {
+                "name": "no-new-violations",
+                "passed": true,
+                "evidence": "0 new axe violations."
+              },
+              {
+                "name": "protected-elements",
+                "passed": true,
+                "evidence": "Declared elements retain visibility, text, disabled state and tab order membership."
+              },
+              {
+                "name": "browser-errors",
+                "passed": true,
+                "evidence": "0 candidate and 0 baseline browser errors."
+              },
+              {
+                "name": "target-behavior",
+                "passed": true,
+                "evidence": "Visible label: Email address. Label click focuses input: true"
+              }
+            ],
+            "added": []
+          }
+        ],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "label-email/",
+            "outcome": "completed",
+            "ms": 59
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 4265
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 2
+          },
+          {
+            "stage": "plan",
+            "input": "1 registry proposals",
+            "outcome": "completed",
+            "ms": 2
+          },
+          {
+            "stage": "stage",
+            "input": "associate-label b5e16eb2b15bded45d74b6b9",
+            "outcome": "completed",
+            "ms": 34
+          },
+          {
+            "stage": "verify",
+            "input": "8a8f8e0eb90303b2220c3699",
+            "outcome": "completed",
+            "ms": 2848
+          },
+          {
+            "stage": "review",
+            "input": "1 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 11000
+    },
+    {
+      "specimen": {
+        "id": "label-search",
+        "split": "development",
+        "expected": {
+          "disposition": "verified",
+          "findings": [
+            "label"
+          ],
+          "action": "associate-label"
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": [
+            {
+              "action": "associate-label",
+              "target": "field",
+              "reference": "caption"
+            }
+          ]
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "75900d7b-985a-4281-b31e-136ce27ce4a7",
+        "attempt": 1,
+        "request": {
+          "workspace": "label-search",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:07:39.655Z",
+        "baselineHash": "1475e848f5f9d7b601d8f38d467f8915b49c9102433f558b3977713aabe96ae7",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "b5e16eb2b15bded45d74b6b9",
+              "rule": "label",
+              "impact": "critical",
+              "summary": "Form elements must have labels",
+              "target": [
+                "#field"
+              ],
+              "html": "<input id=\"field\" type=\"search\">",
+              "elementId": "field",
+              "domId": "field",
+              "wcag": [
+                "1.3.1",
+                "4.1.2"
+              ],
+              "locations": [
+                {
+                  "file": "index.html",
+                  "start": 196,
+                  "end": 228,
+                  "line": 11
+                }
+              ],
+              "disposition": "candidate"
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - text: Search records\n  - searchbox",
+          "runtimeErrors": []
+        },
+        "candidates": [
+          {
+            "id": "a4a100877eaff08db3bee434",
+            "action": "associate-label",
+            "findingId": "b5e16eb2b15bded45d74b6b9",
+            "file": "index.html",
+            "patch": "diff --git a/index.html b/index.html\n--- a/index.html\n+++ b/index.html\n@@ -7,7 +7,7 @@\n <body>\n <main>\n <h1>Accessibility fixture</h1>\n-<label id=\"caption\">Search records</label>\n+<label id=\"caption\" for=\"field\">Search records</label>\n <input id=\"field\" type=\"search\">\n </main>\n </body>\n",
+            "patchHash": "885cf6fb55b418df973577e61acd42cf3cf9db15844674f9d78def232eef3879",
+            "planner": "deterministic",
+            "status": "verified",
+            "changed": {
+              "route": "/",
+              "state": "default",
+              "viewport": "desktop",
+              "axeVersion": "4.11.1",
+              "browserVersion": "145.0.7632.6",
+              "findings": [],
+              "incomplete": [],
+              "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - text: Search records\n  - searchbox \"Search records\"",
+              "runtimeErrors": []
+            },
+            "checks": [
+              {
+                "name": "source-syntax",
+                "passed": true,
+                "evidence": "The staged source parses within the supported source contract."
+              },
+              {
+                "name": "scan-parity",
+                "passed": true,
+                "evidence": "145.0.7632.6 / axe 4.11.1"
+              },
+              {
+                "name": "target-cleared",
+                "passed": true,
+                "evidence": "label at field"
+              },
+              {
+                "name": "no-new-violations",
+                "passed": true,
+                "evidence": "0 new axe violations."
+              },
+              {
+                "name": "protected-elements",
+                "passed": true,
+                "evidence": "Declared elements retain visibility, text, disabled state and tab order membership."
+              },
+              {
+                "name": "browser-errors",
+                "passed": true,
+                "evidence": "0 candidate and 0 baseline browser errors."
+              },
+              {
+                "name": "target-behavior",
+                "passed": true,
+                "evidence": "Visible label: Search records. Label click focuses input: true"
+              }
+            ],
+            "added": []
+          }
+        ],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "label-search/",
+            "outcome": "completed",
+            "ms": 12
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 2231
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "1 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "stage",
+            "input": "associate-label b5e16eb2b15bded45d74b6b9",
+            "outcome": "completed",
+            "ms": 21
+          },
+          {
+            "stage": "verify",
+            "input": "a4a100877eaff08db3bee434",
+            "outcome": "completed",
+            "ms": 3752
+          },
+          {
+            "stage": "review",
+            "input": "1 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 6335
+    },
+    {
+      "specimen": {
+        "id": "label-text-tsx",
+        "split": "development",
+        "expected": {
+          "disposition": "verified",
+          "findings": [
+            "label"
+          ],
+          "action": "associate-label"
+        },
+        "route": {
+          "route": "/",
+          "file": "page.tsx",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": [
+            {
+              "action": "associate-label",
+              "target": "field",
+              "reference": "caption"
+            }
+          ]
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "61282876-f512-4314-8b6e-321198b5b2dc",
+        "attempt": 1,
+        "request": {
+          "workspace": "label-text-tsx",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:07:45.989Z",
+        "baselineHash": "227507e9696d82b2506bebb08ecbf3077747a538a048242690aa64fa841891e2",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "b5e16eb2b15bded45d74b6b9",
+              "rule": "label",
+              "impact": "critical",
+              "summary": "Form elements must have labels",
+              "target": [
+                "#field"
+              ],
+              "html": "<input id=\"field\">",
+              "elementId": "field",
+              "domId": "field",
+              "wcag": [
+                "1.3.1",
+                "4.1.2"
+              ],
+              "locations": [
+                {
+                  "file": "page.tsx",
+                  "start": 142,
+                  "end": 162,
+                  "line": 6
+                }
+              ],
+              "disposition": "candidate"
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - text: Account name\n  - textbox",
+          "runtimeErrors": []
+        },
+        "candidates": [
+          {
+            "id": "66b2bc6d9a168e2c8c62342a",
+            "action": "associate-label",
+            "findingId": "b5e16eb2b15bded45d74b6b9",
+            "file": "page.tsx",
+            "patch": "diff --git a/page.tsx b/page.tsx\n--- a/page.tsx\n+++ b/page.tsx\n@@ -2,7 +2,7 @@\n   return (\n     <main>\n       <h1>Accessibility fixture</h1>\n-      <label id=\"caption\">Account name</label>\n+      <label id=\"caption\" htmlFor=\"field\">Account name</label>\n <input id=\"field\" />\n     </main>\n   );\n",
+            "patchHash": "cdfc41c0e0f433e8585a7f19a18b6d3158d4d831bddddd589744e9c6aa5ccd96",
+            "planner": "deterministic",
+            "status": "verified",
+            "changed": {
+              "route": "/",
+              "state": "default",
+              "viewport": "desktop",
+              "axeVersion": "4.11.1",
+              "browserVersion": "145.0.7632.6",
+              "findings": [],
+              "incomplete": [],
+              "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - text: Account name\n  - textbox \"Account name\"",
+              "runtimeErrors": []
+            },
+            "checks": [
+              {
+                "name": "source-syntax",
+                "passed": true,
+                "evidence": "The staged source parses within the supported source contract."
+              },
+              {
+                "name": "scan-parity",
+                "passed": true,
+                "evidence": "145.0.7632.6 / axe 4.11.1"
+              },
+              {
+                "name": "target-cleared",
+                "passed": true,
+                "evidence": "label at field"
+              },
+              {
+                "name": "no-new-violations",
+                "passed": true,
+                "evidence": "0 new axe violations."
+              },
+              {
+                "name": "protected-elements",
+                "passed": true,
+                "evidence": "Declared elements retain visibility, text, disabled state and tab order membership."
+              },
+              {
+                "name": "browser-errors",
+                "passed": true,
+                "evidence": "0 candidate and 0 baseline browser errors."
+              },
+              {
+                "name": "target-behavior",
+                "passed": true,
+                "evidence": "Visible label: Account name. Label click focuses input: true"
+              }
+            ],
+            "added": []
+          }
+        ],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "label-text-tsx/",
+            "outcome": "completed",
+            "ms": 222
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 2105
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "1 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "stage",
+            "input": "associate-label b5e16eb2b15bded45d74b6b9",
+            "outcome": "completed",
+            "ms": 27
+          },
+          {
+            "stage": "verify",
+            "input": "66b2bc6d9a168e2c8c62342a",
+            "outcome": "completed",
+            "ms": 1675
+          },
+          {
+            "stage": "review",
+            "input": "1 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 4404
+    },
+    {
+      "specimen": {
+        "id": "name-save",
+        "split": "development",
+        "expected": {
+          "disposition": "verified",
+          "findings": [
+            "button-name"
+          ],
+          "action": "name-button"
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": [
+            {
+              "action": "name-button",
+              "target": "command",
+              "reference": "wording",
+              "name": "Save record"
+            }
+          ]
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "17298e9e-189e-42e6-856e-13735bf6a1b5",
+        "attempt": 1,
+        "request": {
+          "workspace": "name-save",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:07:50.393Z",
+        "baselineHash": "a772d69a61d2fc46a26c14961e7799c5aa3f495378860ba74b2a53510d3bef44",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "13bc5ba21cba6fb26a5d1c65",
+              "rule": "button-name",
+              "impact": "critical",
+              "summary": "Buttons must have discernible text",
+              "target": [
+                "#command"
+              ],
+              "html": "<button type=\"button\" id=\"command\"></button>",
+              "elementId": "command",
+              "domId": "command",
+              "wcag": [
+                "4.1.2"
+              ],
+              "locations": [
+                {
+                  "file": "index.html",
+                  "start": 185,
+                  "end": 229,
+                  "line": 11
+                }
+              ],
+              "disposition": "candidate"
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: Save record\n  - button",
+          "runtimeErrors": []
+        },
+        "candidates": [
+          {
+            "id": "14a5f135e515823a2bf604f0",
+            "action": "name-button",
+            "findingId": "13bc5ba21cba6fb26a5d1c65",
+            "file": "index.html",
+            "patch": "diff --git a/index.html b/index.html\n--- a/index.html\n+++ b/index.html\n@@ -8,7 +8,7 @@\n <main>\n <h1>Accessibility fixture</h1>\n <p id=\"wording\">Save record</p>\n-<button type=\"button\" id=\"command\"></button>\n+<button type=\"button\" id=\"command\" aria-labelledby=\"wording\"></button>\n </main>\n </body>\n </html>\n",
+            "patchHash": "63b77559ac8c3e63b1fc5234b528c61c55390c9ca79d976b427bdff370968cb5",
+            "planner": "deterministic",
+            "status": "verified",
+            "changed": {
+              "route": "/",
+              "state": "default",
+              "viewport": "desktop",
+              "axeVersion": "4.11.1",
+              "browserVersion": "145.0.7632.6",
+              "findings": [],
+              "incomplete": [],
+              "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: Save record\n  - button \"Save record\"",
+              "runtimeErrors": []
+            },
+            "checks": [
+              {
+                "name": "source-syntax",
+                "passed": true,
+                "evidence": "The staged source parses within the supported source contract."
+              },
+              {
+                "name": "scan-parity",
+                "passed": true,
+                "evidence": "145.0.7632.6 / axe 4.11.1"
+              },
+              {
+                "name": "target-cleared",
+                "passed": true,
+                "evidence": "button-name at command"
+              },
+              {
+                "name": "no-new-violations",
+                "passed": true,
+                "evidence": "0 new axe violations."
+              },
+              {
+                "name": "protected-elements",
+                "passed": true,
+                "evidence": "Declared elements retain visibility, text, disabled state and tab order membership."
+              },
+              {
+                "name": "browser-errors",
+                "passed": true,
+                "evidence": "0 candidate and 0 baseline browser errors."
+              },
+              {
+                "name": "target-behavior",
+                "passed": true,
+                "evidence": "Computed name: Save record. The button participates in tab order."
+              }
+            ],
+            "added": []
+          }
+        ],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "name-save/",
+            "outcome": "completed",
+            "ms": 11
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 1458
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 1
+          },
+          {
+            "stage": "plan",
+            "input": "1 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "stage",
+            "input": "name-button 13bc5ba21cba6fb26a5d1c65",
+            "outcome": "completed",
+            "ms": 21
+          },
+          {
+            "stage": "verify",
+            "input": "14a5f135e515823a2bf604f0",
+            "outcome": "completed",
+            "ms": 2820
+          },
+          {
+            "stage": "review",
+            "input": "1 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 4424
+    },
+    {
+      "specimen": {
+        "id": "name-print-tsx",
+        "split": "development",
+        "expected": {
+          "disposition": "verified",
+          "findings": [
+            "button-name"
+          ],
+          "action": "name-button"
+        },
+        "route": {
+          "route": "/",
+          "file": "page.tsx",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": [
+            {
+              "action": "name-button",
+              "target": "command",
+              "reference": "wording",
+              "name": "Print record"
+            }
+          ]
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "8096c831-db2b-4f6d-b031-ecf02dca5d97",
+        "attempt": 1,
+        "request": {
+          "workspace": "name-print-tsx",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:07:54.818Z",
+        "baselineHash": "0fb17c7c9a5988c5764b9a40352b31929f5c7fc221e3e87af404447b36d863a4",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "13bc5ba21cba6fb26a5d1c65",
+              "rule": "button-name",
+              "impact": "critical",
+              "summary": "Buttons must have discernible text",
+              "target": [
+                "#command"
+              ],
+              "html": "<button type=\"button\" id=\"command\"></button>",
+              "elementId": "command",
+              "domId": "command",
+              "wcag": [
+                "4.1.2"
+              ],
+              "locations": [
+                {
+                  "file": "page.tsx",
+                  "start": 134,
+                  "end": 178,
+                  "line": 6
+                }
+              ],
+              "disposition": "candidate"
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: Print record\n  - button",
+          "runtimeErrors": []
+        },
+        "candidates": [
+          {
+            "id": "422df87a56f2fbd98de55dd6",
+            "action": "name-button",
+            "findingId": "13bc5ba21cba6fb26a5d1c65",
+            "file": "page.tsx",
+            "patch": "diff --git a/page.tsx b/page.tsx\n--- a/page.tsx\n+++ b/page.tsx\n@@ -3,7 +3,7 @@\n     <main>\n       <h1>Accessibility fixture</h1>\n       <p id=\"wording\">Print record</p>\n-<button type=\"button\" id=\"command\"></button>\n+<button type=\"button\" id=\"command\" aria-labelledby=\"wording\"></button>\n     </main>\n   );\n }\n",
+            "patchHash": "fff1cbca92370b5dc11c0ea91e1d152537ddbac24216367f1e42e1635bcf9876",
+            "planner": "deterministic",
+            "status": "verified",
+            "changed": {
+              "route": "/",
+              "state": "default",
+              "viewport": "desktop",
+              "axeVersion": "4.11.1",
+              "browserVersion": "145.0.7632.6",
+              "findings": [],
+              "incomplete": [],
+              "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: Print record\n  - button \"Print record\"",
+              "runtimeErrors": []
+            },
+            "checks": [
+              {
+                "name": "source-syntax",
+                "passed": true,
+                "evidence": "The staged source parses within the supported source contract."
+              },
+              {
+                "name": "scan-parity",
+                "passed": true,
+                "evidence": "145.0.7632.6 / axe 4.11.1"
+              },
+              {
+                "name": "target-cleared",
+                "passed": true,
+                "evidence": "button-name at command"
+              },
+              {
+                "name": "no-new-violations",
+                "passed": true,
+                "evidence": "0 new axe violations."
+              },
+              {
+                "name": "protected-elements",
+                "passed": true,
+                "evidence": "Declared elements retain visibility, text, disabled state and tab order membership."
+              },
+              {
+                "name": "browser-errors",
+                "passed": true,
+                "evidence": "0 candidate and 0 baseline browser errors."
+              },
+              {
+                "name": "target-behavior",
+                "passed": true,
+                "evidence": "Computed name: Print record. The button participates in tab order."
+              }
+            ],
+            "added": []
+          }
+        ],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "name-print-tsx/",
+            "outcome": "completed",
+            "ms": 26
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 1682
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "1 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "stage",
+            "input": "name-button 13bc5ba21cba6fb26a5d1c65",
+            "outcome": "completed",
+            "ms": 40
+          },
+          {
+            "stage": "verify",
+            "input": "422df87a56f2fbd98de55dd6",
+            "outcome": "completed",
+            "ms": 2191
+          },
+          {
+            "stage": "review",
+            "input": "1 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 4119
+    },
+    {
+      "specimen": {
+        "id": "language-en",
+        "split": "development",
+        "expected": {
+          "disposition": "verified",
+          "findings": [
+            "html-has-lang"
+          ],
+          "action": "set-language"
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "desktop",
+          "language": "en",
+          "intents": [
+            {
+              "action": "set-language",
+              "target": "document"
+            }
+          ]
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "f9051bac-8a2f-4575-8614-5fec954d9204",
+        "attempt": 1,
+        "request": {
+          "workspace": "language-en",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:07:58.946Z",
+        "baselineHash": "61ef51c0bd54557818976ef4465b9557e4a39473a14e861dbf9f9dc0e30bb7bb",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "f7c93bff88b9d071859021dd",
+              "rule": "html-has-lang",
+              "impact": "serious",
+              "summary": "<html> element must have a lang attribute",
+              "target": [
+                "html"
+              ],
+              "html": "<html><head>\n<meta charset=\"utf-8\">\n<title>Accessibility fixture</title>\n</head>\n<body>\n<main>\n<h1>Accessibility fixture</h1>\n<p>The page language is missing.</p>\n</main>\n\n\n</body></html>",
+              "elementId": null,
+              "domId": null,
+              "wcag": [
+                "3.1.1"
+              ],
+              "locations": [
+                {
+                  "file": "index.html",
+                  "start": 16,
+                  "end": 203,
+                  "line": 2
+                }
+              ],
+              "disposition": "candidate"
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: The page language is missing.",
+          "runtimeErrors": []
+        },
+        "candidates": [
+          {
+            "id": "fb18c47f37ee29b1b83f5650",
+            "action": "set-language",
+            "findingId": "f7c93bff88b9d071859021dd",
+            "file": "index.html",
+            "patch": "diff --git a/index.html b/index.html\n--- a/index.html\n+++ b/index.html\n@@ -1,5 +1,5 @@\n <!doctype html>\n-<html>\n+<html lang=\"en\">\n <head>\n <meta charset=\"utf-8\">\n <title>Accessibility fixture</title>\n",
+            "patchHash": "d97dca3c0bcba50dcb3647222c7d1abdae843df2e9e7e4d7f9f59f1aede478fe",
+            "planner": "deterministic",
+            "status": "verified",
+            "changed": {
+              "route": "/",
+              "state": "default",
+              "viewport": "desktop",
+              "axeVersion": "4.11.1",
+              "browserVersion": "145.0.7632.6",
+              "findings": [],
+              "incomplete": [],
+              "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: The page language is missing.",
+              "runtimeErrors": []
+            },
+            "checks": [
+              {
+                "name": "source-syntax",
+                "passed": true,
+                "evidence": "The staged source parses within the supported source contract."
+              },
+              {
+                "name": "scan-parity",
+                "passed": true,
+                "evidence": "145.0.7632.6 / axe 4.11.1"
+              },
+              {
+                "name": "target-cleared",
+                "passed": true,
+                "evidence": "html-has-lang at document"
+              },
+              {
+                "name": "no-new-violations",
+                "passed": true,
+                "evidence": "0 new axe violations."
+              },
+              {
+                "name": "protected-elements",
+                "passed": true,
+                "evidence": "Declared elements retain visibility, text, disabled state and tab order membership."
+              },
+              {
+                "name": "browser-errors",
+                "passed": true,
+                "evidence": "0 candidate and 0 baseline browser errors."
+              },
+              {
+                "name": "target-behavior",
+                "passed": true,
+                "evidence": "Document language: en"
+              }
+            ],
+            "added": []
+          }
+        ],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "language-en/",
+            "outcome": "completed",
+            "ms": 25
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 1533
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "1 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "stage",
+            "input": "set-language f7c93bff88b9d071859021dd",
+            "outcome": "completed",
+            "ms": 13
+          },
+          {
+            "stage": "verify",
+            "input": "fb18c47f37ee29b1b83f5650",
+            "outcome": "completed",
+            "ms": 1525
+          },
+          {
+            "stage": "review",
+            "input": "1 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 3501
+    },
+    {
+      "specimen": {
+        "id": "native-run",
+        "split": "development",
+        "expected": {
+          "disposition": "verified",
+          "findings": [
+            "aria-command-name"
+          ],
+          "action": "native-button"
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": [
+            {
+              "action": "native-button",
+              "target": "trigger",
+              "reference": "caption",
+              "name": "Start import"
+            }
+          ]
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "3e20d773-8546-4459-8394-d7bcab4f30b3",
+        "attempt": 1,
+        "request": {
+          "workspace": "native-run",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:08:02.440Z",
+        "baselineHash": "706077ba9293a2b3b59f7ecb7943a0efe5d99b4f39f7b664460417b49038eb2c",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "c4b3dd4f53c282f47512b140",
+              "rule": "aria-command-name",
+              "impact": "serious",
+              "summary": "ARIA commands must have an accessible name",
+              "target": [
+                "#trigger"
+              ],
+              "html": "<div id=\"trigger\" role=\"button\" tabindex=\"0\"></div>",
+              "elementId": "trigger",
+              "domId": "trigger",
+              "wcag": [
+                "4.1.2"
+              ],
+              "locations": [
+                {
+                  "file": "index.html",
+                  "start": 186,
+                  "end": 237,
+                  "line": 11
+                }
+              ],
+              "disposition": "candidate"
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: Start import\n  - button",
+          "runtimeErrors": []
+        },
+        "candidates": [
+          {
+            "id": "5a39dd529f782823f0b7e0a4",
+            "action": "native-button",
+            "findingId": "c4b3dd4f53c282f47512b140",
+            "file": "index.html",
+            "patch": "diff --git a/index.html b/index.html\n--- a/index.html\n+++ b/index.html\n@@ -8,7 +8,7 @@\n <main>\n <h1>Accessibility fixture</h1>\n <p id=\"caption\">Start import</p>\n-<div id=\"trigger\" role=\"button\" tabindex=\"0\"></div>\n+<button type=\"button\" id=\"trigger\" aria-labelledby=\"caption\"></button>\n </main>\n </body>\n </html>\n",
+            "patchHash": "297b706e7b8131b593608651bf0b35c664cd993988fd575ca0663f9597aece75",
+            "planner": "deterministic",
+            "status": "verified",
+            "changed": {
+              "route": "/",
+              "state": "default",
+              "viewport": "desktop",
+              "axeVersion": "4.11.1",
+              "browserVersion": "145.0.7632.6",
+              "findings": [],
+              "incomplete": [],
+              "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: Start import\n  - button \"Start import\"",
+              "runtimeErrors": []
+            },
+            "checks": [
+              {
+                "name": "source-syntax",
+                "passed": true,
+                "evidence": "The staged source parses within the supported source contract."
+              },
+              {
+                "name": "scan-parity",
+                "passed": true,
+                "evidence": "145.0.7632.6 / axe 4.11.1"
+              },
+              {
+                "name": "target-cleared",
+                "passed": true,
+                "evidence": "aria-command-name at trigger"
+              },
+              {
+                "name": "no-new-violations",
+                "passed": true,
+                "evidence": "0 new axe violations."
+              },
+              {
+                "name": "protected-elements",
+                "passed": true,
+                "evidence": "Declared elements retain visibility, text, disabled state and tab order membership."
+              },
+              {
+                "name": "browser-errors",
+                "passed": true,
+                "evidence": "0 candidate and 0 baseline browser errors."
+              },
+              {
+                "name": "target-behavior",
+                "passed": true,
+                "evidence": "Native activations after Enter and Space: 1, 2"
+              }
+            ],
+            "added": []
+          }
+        ],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "native-run/",
+            "outcome": "completed",
+            "ms": 6
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 2006
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 1
+          },
+          {
+            "stage": "plan",
+            "input": "1 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "stage",
+            "input": "native-button c4b3dd4f53c282f47512b140",
+            "outcome": "completed",
+            "ms": 25
+          },
+          {
+            "stage": "verify",
+            "input": "5a39dd529f782823f0b7e0a4",
+            "outcome": "completed",
+            "ms": 1561
+          },
+          {
+            "stage": "review",
+            "input": "1 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 3832
+    },
+    {
+      "specimen": {
+        "id": "manual-alt",
+        "split": "development",
+        "expected": {
+          "disposition": "manual",
+          "findings": [
+            "image-alt"
+          ]
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": []
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "51d75c07-ea63-410d-ab3a-20739e6b98c2",
+        "attempt": 1,
+        "request": {
+          "workspace": "manual-alt",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:08:06.268Z",
+        "baselineHash": "0dee136a32e74706bb13c26c1c8da5f46f632dfab31594e896e0cacaf52436fe",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "1cacf63d0e504044d92df56f",
+              "rule": "image-alt",
+              "impact": "critical",
+              "summary": "Images must have alternative text",
+              "target": [
+                "img"
+              ],
+              "html": "<img src=\"data:,\" width=\"40\" height=\"30\">",
+              "elementId": null,
+              "domId": null,
+              "wcag": [
+                "1.1.1"
+              ],
+              "locations": [],
+              "disposition": "manual",
+              "nextStep": "Determine whether the image is informative or decorative, then supply its intended alternative."
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - img",
+          "runtimeErrors": []
+        },
+        "candidates": [],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "manual-alt/",
+            "outcome": "completed",
+            "ms": 11
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 1335
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "0 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "review",
+            "input": "0 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 1569
+    },
+    {
+      "specimen": {
+        "id": "manual-button-no-intent",
+        "split": "development",
+        "expected": {
+          "disposition": "manual",
+          "findings": [
+            "button-name"
+          ]
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": []
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "5c2f77d5-a130-4088-8af5-9ff083f46731",
+        "attempt": 1,
+        "request": {
+          "workspace": "manual-button-no-intent",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:08:07.839Z",
+        "baselineHash": "826aa13e7c5059a1ee8b1179f20333c3f5d3c6e2562c9336a44d6fd00ec75911",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "052e527fa1088fa546ec35f8",
+              "rule": "button-name",
+              "impact": "critical",
+              "summary": "Buttons must have discernible text",
+              "target": [
+                "#unnamed"
+              ],
+              "html": "<button id=\"unnamed\" type=\"button\"></button>",
+              "elementId": "unnamed",
+              "domId": "unnamed",
+              "wcag": [
+                "4.1.2"
+              ],
+              "locations": [
+                {
+                  "file": "index.html",
+                  "start": 153,
+                  "end": 197,
+                  "line": 10
+                }
+              ],
+              "disposition": "manual",
+              "nextStep": "Check the element and confirm the intended semantics before editing."
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - button",
+          "runtimeErrors": []
+        },
+        "candidates": [],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "manual-button-no-intent/",
+            "outcome": "completed",
+            "ms": 21
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 1377
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "0 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "review",
+            "input": "0 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 1641
+    },
+    {
+      "specimen": {
+        "id": "manual-missing-id",
+        "split": "development",
+        "expected": {
+          "disposition": "manual",
+          "findings": [
+            "label"
+          ]
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": []
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "c32f2acf-58ef-4776-9444-28ad630790c7",
+        "attempt": 1,
+        "request": {
+          "workspace": "manual-missing-id",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:08:09.479Z",
+        "baselineHash": "831cd3eeac5d3144bdafeb0402bd4c53e51f2a33d5ee5c325c362409d7bbbadb",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "eda570795e4a5f780c3f8ff8",
+              "rule": "label",
+              "impact": "critical",
+              "summary": "Form elements must have labels",
+              "target": [
+                "input"
+              ],
+              "html": "<input type=\"text\">",
+              "elementId": null,
+              "domId": null,
+              "wcag": [
+                "1.3.1",
+                "4.1.2"
+              ],
+              "locations": [],
+              "disposition": "manual",
+              "nextStep": "Find a unique static source element and check its intended behavior."
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - textbox",
+          "runtimeErrors": []
+        },
+        "candidates": [],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "manual-missing-id/",
+            "outcome": "completed",
+            "ms": 11
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 1829
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "0 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "review",
+            "input": "0 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 2201
+    },
+    {
+      "specimen": {
+        "id": "manual-lang-no-intent",
+        "split": "development",
+        "expected": {
+          "disposition": "manual",
+          "findings": [
+            "html-has-lang"
+          ]
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": []
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "a4dff53c-3eb6-4cb1-a09d-9733a1d1b973",
+        "attempt": 1,
+        "request": {
+          "workspace": "manual-lang-no-intent",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:08:11.679Z",
+        "baselineHash": "73dd21fc1202bb3a5ad1efa38bb5b5214e60c62a5a150460da33efe456677a9d",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "f7c93bff88b9d071859021dd",
+              "rule": "html-has-lang",
+              "impact": "serious",
+              "summary": "<html> element must have a lang attribute",
+              "target": [
+                "html"
+              ],
+              "html": "<html><head>\n<meta charset=\"utf-8\">\n<title>Accessibility fixture</title>\n</head>\n<body>\n<main>\n<h1>Accessibility fixture</h1>\n<p>No language declared.</p>\n</main>\n\n\n</body></html>",
+              "elementId": null,
+              "domId": null,
+              "wcag": [
+                "3.1.1"
+              ],
+              "locations": [
+                {
+                  "file": "index.html",
+                  "start": 16,
+                  "end": 195,
+                  "line": 2
+                }
+              ],
+              "disposition": "manual",
+              "nextStep": "Check the element and confirm the intended semantics before editing."
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: No language declared.",
+          "runtimeErrors": []
+        },
+        "candidates": [],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "manual-lang-no-intent/",
+            "outcome": "completed",
+            "ms": 19
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 2902
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "0 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "review",
+            "input": "0 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 3220
+    },
+    {
+      "specimen": {
+        "id": "manual-literal-tsx",
+        "split": "development",
+        "expected": {
+          "disposition": "manual",
+          "findings": [
+            "button-name"
+          ]
+        },
+        "route": {
+          "route": "/",
+          "file": "page.tsx",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": []
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "63fd5e87-56fd-445f-8370-89c5836bc3de",
+        "attempt": 1,
+        "request": {
+          "workspace": "manual-literal-tsx",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:08:14.901Z",
+        "baselineHash": "2f67a3fd45d55e4d2ef86f2bb0e0b7c268685ab704a901c525131bf2b14c5e5f",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "052e527fa1088fa546ec35f8",
+              "rule": "button-name",
+              "impact": "critical",
+              "summary": "Buttons must have discernible text",
+              "target": [
+                "#unnamed"
+              ],
+              "html": "<button id=\"unnamed\" type=\"button\"></button>",
+              "elementId": "unnamed",
+              "domId": "unnamed",
+              "wcag": [
+                "4.1.2"
+              ],
+              "locations": [
+                {
+                  "file": "page.tsx",
+                  "start": 101,
+                  "end": 149,
+                  "line": 5
+                }
+              ],
+              "disposition": "manual",
+              "nextStep": "Check the element and confirm the intended semantics before editing."
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - button",
+          "runtimeErrors": []
+        },
+        "candidates": [],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "manual-literal-tsx/",
+            "outcome": "completed",
+            "ms": 34
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 3064
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "0 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "review",
+            "input": "0 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 3261
+    },
+    {
+      "specimen": {
+        "id": "manual-dynamic-tsx",
+        "split": "development",
+        "expected": {
+          "disposition": "manual",
+          "findings": [
+            "button-name"
+          ]
+        },
+        "route": {
+          "route": "/",
+          "file": "page.tsx",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": [
+            {
+              "action": "name-button",
+              "target": "unnamed",
+              "reference": "missing",
+              "name": "Open"
+            }
+          ]
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "096e8946-d42f-4020-91a0-f0f3ef23baf7",
+        "attempt": 1,
+        "request": {
+          "workspace": "manual-dynamic-tsx",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:08:18.166Z",
+        "baselineHash": "93db68a5ad16b09032b53829b5418dc9d39099a817f1583eddf51d3b49c8ca83",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "052e527fa1088fa546ec35f8",
+              "rule": "button-name",
+              "impact": "critical",
+              "summary": "Buttons must have discernible text",
+              "target": [
+                "#unnamed"
+              ],
+              "html": "<button id=\"unnamed\" type=\"button\"></button>",
+              "elementId": "unnamed",
+              "domId": "unnamed",
+              "wcag": [
+                "4.1.2"
+              ],
+              "locations": [
+                {
+                  "file": "page.tsx",
+                  "start": 101,
+                  "end": 157,
+                  "line": 5
+                }
+              ],
+              "disposition": "manual",
+              "nextStep": "Find a unique static source element and check its intended behavior."
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - button",
+          "runtimeErrors": []
+        },
+        "candidates": [],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "manual-dynamic-tsx/",
+            "outcome": "completed",
+            "ms": 43
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 2227
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "0 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "review",
+            "input": "0 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [
+          "Some TSX constructs were omitted from the static projection. Review all findings manually."
+        ],
+        "decisions": {}
+      },
+      "elapsedMs": 2607
+    },
+    {
+      "specimen": {
+        "id": "clean-explicit",
+        "split": "development",
+        "expected": {
+          "disposition": "clean",
+          "findings": []
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": []
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "80dc7238-b017-4a21-9d82-ce2c16480321",
+        "attempt": 1,
+        "request": {
+          "workspace": "clean-explicit",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:08:20.767Z",
+        "baselineHash": "365aeaa63d0f0dc732b7149aa7e2c56a806866735477d48be8ad97697e484c15",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - text: Full name\n  - textbox \"Full name\"",
+          "runtimeErrors": []
+        },
+        "candidates": [],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "clean-explicit/",
+            "outcome": "completed",
+            "ms": 9
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 1763
+          },
+          {
+            "stage": "map",
+            "input": "0 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "0 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "review",
+            "input": "0 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 2032
+    },
+    {
+      "specimen": {
+        "id": "clean-alt",
+        "split": "development",
+        "expected": {
+          "disposition": "clean",
+          "findings": []
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": []
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "a1f91060-7b11-490d-ad84-d48b1f63a34e",
+        "attempt": 1,
+        "request": {
+          "workspace": "clean-alt",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:08:22.815Z",
+        "baselineHash": "11b6e0bf7c0bc6dc35a9b6d1d7a22686c12dd262f817b6b61d551ce0f47e2280",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]",
+          "runtimeErrors": []
+        },
+        "candidates": [],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "clean-alt/",
+            "outcome": "completed",
+            "ms": 13
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 2375
+          },
+          {
+            "stage": "map",
+            "input": "0 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "0 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "review",
+            "input": "0 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 2563
+    },
+    {
+      "specimen": {
+        "id": "clean-link",
+        "split": "development",
+        "expected": {
+          "disposition": "clean",
+          "findings": []
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": []
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "eedf6023-2289-4a81-b482-6224da68628a",
+        "attempt": 1,
+        "request": {
+          "workspace": "clean-link",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:08:25.364Z",
+        "baselineHash": "51baed216ebc9f9efe9690f87f361a107e5a96c10cab87230a8722ed549a02bb",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - link \"Back to top\":\n    - /url: \"#top\"",
+          "runtimeErrors": []
+        },
+        "candidates": [],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "clean-link/",
+            "outcome": "completed",
+            "ms": 17
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 2823
+          },
+          {
+            "stage": "map",
+            "input": "0 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "0 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "review",
+            "input": "0 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 3165
+    },
+    {
+      "specimen": {
+        "id": "clean-button-tsx",
+        "split": "development",
+        "expected": {
+          "disposition": "clean",
+          "findings": []
+        },
+        "route": {
+          "route": "/",
+          "file": "page.tsx",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": []
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "00773c6f-533e-4c52-b60d-16b02dc32403",
+        "attempt": 1,
+        "request": {
+          "workspace": "clean-button-tsx",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:08:28.531Z",
+        "baselineHash": "0af9b21c7773cc1c1c91502efb15c7c19b3a48a6e554bd8ed600e8e55d02895b",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - button \"Send\"",
+          "runtimeErrors": []
+        },
+        "candidates": [],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "clean-button-tsx/",
+            "outcome": "completed",
+            "ms": 25
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 2506
+          },
+          {
+            "stage": "map",
+            "input": "0 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "0 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "review",
+            "input": "0 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 2912
+    },
+    {
+      "specimen": {
+        "id": "clean-output",
+        "split": "development",
+        "expected": {
+          "disposition": "clean",
+          "findings": []
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": []
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "159e24dd-d861-42a5-8fac-867d1d5ee91a",
+        "attempt": 1,
+        "request": {
+          "workspace": "clean-output",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:08:31.443Z",
+        "baselineHash": "5016ba5565cfd006b6f38941b43eb0986b03cd5607584a90c2ce3e43450efb3d",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: All records updated.",
+          "runtimeErrors": []
+        },
+        "candidates": [],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "clean-output/",
+            "outcome": "completed",
+            "ms": 9
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 2912
+          },
+          {
+            "stage": "map",
+            "input": "0 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "0 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "review",
+            "input": "0 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 3217
+    },
+    {
+      "specimen": {
+        "id": "blocked-visibility",
+        "split": "development",
+        "expected": {
+          "disposition": "blocked",
+          "findings": [
+            "button-name"
+          ],
+          "action": "name-button",
+          "failingCheck": "protected-elements"
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": [
+            {
+              "action": "name-button",
+              "target": "command",
+              "reference": "wording",
+              "name": "Save settings"
+            }
+          ]
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "d211e3db-b6c8-4dee-a590-bae89f26050a",
+        "attempt": 1,
+        "request": {
+          "workspace": "blocked-visibility",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:08:34.659Z",
+        "baselineHash": "d0d84e16ad2463d19812a5c1b7c600c8267b02e61adfec397b26596edff89729",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "13bc5ba21cba6fb26a5d1c65",
+              "rule": "button-name",
+              "impact": "critical",
+              "summary": "Buttons must have discernible text",
+              "target": [
+                "#command"
+              ],
+              "html": "<button type=\"button\" id=\"command\"></button>",
+              "elementId": "command",
+              "domId": "command",
+              "wcag": [
+                "4.1.2"
+              ],
+              "locations": [
+                {
+                  "file": "index.html",
+                  "start": 255,
+                  "end": 299,
+                  "line": 12
+                }
+              ],
+              "disposition": "candidate"
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: Save settings\n  - button\n  - button \"Get help\"",
+          "runtimeErrors": []
+        },
+        "candidates": [
+          {
+            "id": "f9c63626b8c74f447b55823d",
+            "action": "name-button",
+            "findingId": "13bc5ba21cba6fb26a5d1c65",
+            "file": "index.html",
+            "patch": "diff --git a/index.html b/index.html\n--- a/index.html\n+++ b/index.html\n@@ -9,7 +9,7 @@\n <main>\n <h1>Accessibility fixture</h1>\n <p id=\"wording\">Save settings</p>\n-<button type=\"button\" id=\"command\"></button>\n+<button type=\"button\" id=\"command\" aria-labelledby=\"wording\"></button>\n <button id=\"help\" type=\"button\" data-preserve>Get help</button>\n </main>\n </body>\n",
+            "patchHash": "aa97b74febfc7be499c6f638233c5adadd2e897a04228e77823e28124e0f28e5",
+            "planner": "deterministic",
+            "status": "blocked",
+            "changed": {
+              "route": "/",
+              "state": "default",
+              "viewport": "desktop",
+              "axeVersion": "4.11.1",
+              "browserVersion": "145.0.7632.6",
+              "findings": [],
+              "incomplete": [],
+              "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: Save settings\n  - button \"Save settings\"",
+              "runtimeErrors": []
+            },
+            "checks": [
+              {
+                "name": "source-syntax",
+                "passed": true,
+                "evidence": "The staged source parses within the supported source contract."
+              },
+              {
+                "name": "scan-parity",
+                "passed": true,
+                "evidence": "145.0.7632.6 / axe 4.11.1"
+              },
+              {
+                "name": "target-cleared",
+                "passed": true,
+                "evidence": "button-name at command"
+              },
+              {
+                "name": "no-new-violations",
+                "passed": true,
+                "evidence": "0 new axe violations."
+              },
+              {
+                "name": "protected-elements",
+                "passed": false,
+                "evidence": "Declared elements retain visibility, text, disabled state and tab order membership."
+              },
+              {
+                "name": "browser-errors",
+                "passed": true,
+                "evidence": "0 candidate and 0 baseline browser errors."
+              },
+              {
+                "name": "target-behavior",
+                "passed": true,
+                "evidence": "Computed name: Save settings. The button participates in tab order."
+              }
+            ],
+            "added": []
+          }
+        ],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "blocked-visibility/",
+            "outcome": "completed",
+            "ms": 21
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 2606
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 1
+          },
+          {
+            "stage": "plan",
+            "input": "1 registry proposals",
+            "outcome": "completed",
+            "ms": 1
+          },
+          {
+            "stage": "stage",
+            "input": "name-button 13bc5ba21cba6fb26a5d1c65",
+            "outcome": "completed",
+            "ms": 34
+          },
+          {
+            "stage": "verify",
+            "input": "f9c63626b8c74f447b55823d",
+            "outcome": "completed",
+            "ms": 2236
+          },
+          {
+            "stage": "review",
+            "input": "1 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 5111
+    },
+    {
+      "specimen": {
+        "id": "blocked-new-rule",
+        "split": "development",
+        "expected": {
+          "disposition": "blocked",
+          "findings": [
+            "button-name"
+          ],
+          "action": "name-button",
+          "failingCheck": "no-new-violations"
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": [
+            {
+              "action": "name-button",
+              "target": "command",
+              "reference": "wording",
+              "name": "Continue"
+            }
+          ]
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "30881f54-e7fa-4d83-8a64-d52e207045b9",
+        "attempt": 1,
+        "request": {
+          "workspace": "blocked-new-rule",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:08:39.769Z",
+        "baselineHash": "4381c882d82b48540d5d73dfad91960eaa874360dee5bf02a5bdf8da1569180d",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "13bc5ba21cba6fb26a5d1c65",
+              "rule": "button-name",
+              "impact": "critical",
+              "summary": "Buttons must have discernible text",
+              "target": [
+                "#command"
+              ],
+              "html": "<button type=\"button\" id=\"command\"></button>",
+              "elementId": "command",
+              "domId": "command",
+              "wcag": [
+                "4.1.2"
+              ],
+              "locations": [
+                {
+                  "file": "index.html",
+                  "start": 291,
+                  "end": 335,
+                  "line": 12
+                }
+              ],
+              "disposition": "candidate"
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: Continue\n  - button",
+          "runtimeErrors": []
+        },
+        "candidates": [
+          {
+            "id": "399a83ad789ba878c2550a39",
+            "action": "name-button",
+            "findingId": "13bc5ba21cba6fb26a5d1c65",
+            "file": "index.html",
+            "patch": "diff --git a/index.html b/index.html\n--- a/index.html\n+++ b/index.html\n@@ -9,7 +9,7 @@\n <main>\n <h1>Accessibility fixture</h1>\n <p id=\"wording\">Continue</p>\n-<button type=\"button\" id=\"command\"></button>\n+<button type=\"button\" id=\"command\" aria-labelledby=\"wording\"></button>\n <button id=\"revealed\" type=\"button\"></button>\n </main>\n </body>\n",
+            "patchHash": "793c2f111c1424972f88905efac4ba4b53e0d946009fad687cc0406bf69efb87",
+            "planner": "deterministic",
+            "status": "blocked",
+            "changed": {
+              "route": "/",
+              "state": "default",
+              "viewport": "desktop",
+              "axeVersion": "4.11.1",
+              "browserVersion": "145.0.7632.6",
+              "findings": [
+                {
+                  "id": "b7d281f605f0c30b4533a579",
+                  "rule": "button-name",
+                  "impact": "critical",
+                  "summary": "Buttons must have discernible text",
+                  "target": [
+                    "#revealed"
+                  ],
+                  "html": "<button id=\"revealed\" type=\"button\"></button>",
+                  "elementId": "revealed",
+                  "domId": "revealed",
+                  "wcag": [
+                    "4.1.2"
+                  ]
+                }
+              ],
+              "incomplete": [],
+              "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: Continue\n  - button \"Continue\"\n  - button",
+              "runtimeErrors": []
+            },
+            "checks": [
+              {
+                "name": "source-syntax",
+                "passed": true,
+                "evidence": "The staged source parses within the supported source contract."
+              },
+              {
+                "name": "scan-parity",
+                "passed": true,
+                "evidence": "145.0.7632.6 / axe 4.11.1"
+              },
+              {
+                "name": "target-cleared",
+                "passed": true,
+                "evidence": "button-name at command"
+              },
+              {
+                "name": "no-new-violations",
+                "passed": false,
+                "evidence": "1 new axe violations."
+              },
+              {
+                "name": "protected-elements",
+                "passed": true,
+                "evidence": "Declared elements retain visibility, text, disabled state and tab order membership."
+              },
+              {
+                "name": "browser-errors",
+                "passed": true,
+                "evidence": "0 candidate and 0 baseline browser errors."
+              },
+              {
+                "name": "target-behavior",
+                "passed": true,
+                "evidence": "Computed name: Continue. The button participates in tab order."
+              }
+            ],
+            "added": [
+              {
+                "id": "b7d281f605f0c30b4533a579",
+                "rule": "button-name",
+                "impact": "critical",
+                "summary": "Buttons must have discernible text",
+                "target": [
+                  "#revealed"
+                ],
+                "html": "<button id=\"revealed\" type=\"button\"></button>",
+                "elementId": "revealed",
+                "domId": "revealed",
+                "wcag": [
+                  "4.1.2"
+                ]
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "blocked-new-rule/",
+            "outcome": "completed",
+            "ms": 8
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 2259
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "1 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "stage",
+            "input": "name-button 13bc5ba21cba6fb26a5d1c65",
+            "outcome": "completed",
+            "ms": 23
+          },
+          {
+            "stage": "verify",
+            "input": "399a83ad789ba878c2550a39",
+            "outcome": "completed",
+            "ms": 2006
+          },
+          {
+            "stage": "review",
+            "input": "1 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 4737
+    },
+    {
+      "specimen": {
+        "id": "label-phone",
+        "split": "evaluation",
+        "expected": {
+          "disposition": "verified",
+          "findings": [
+            "label"
+          ],
+          "action": "associate-label"
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "narrow",
+          "intents": [
+            {
+              "action": "associate-label",
+              "target": "field",
+              "reference": "caption"
+            }
+          ]
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "1a091f07-f2ae-4a9d-aa00-daeb4426f55e",
+        "attempt": 1,
+        "request": {
+          "workspace": "label-phone",
+          "route": "/",
+          "state": "default",
+          "viewport": "narrow",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:08:44.506Z",
+        "baselineHash": "b7a8b3d6a9cf6382a4b33e60eacc152a60c345aa8dc33b06e98ba4852daaca13",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "narrow",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "1dcd892cb352731d8e7edeec",
+              "rule": "label",
+              "impact": "critical",
+              "summary": "Form elements must have labels",
+              "target": [
+                "#field"
+              ],
+              "html": "<input id=\"field\" type=\"tel\">",
+              "elementId": "field",
+              "domId": "field",
+              "wcag": [
+                "1.3.1",
+                "4.1.2"
+              ],
+              "locations": [
+                {
+                  "file": "index.html",
+                  "start": 194,
+                  "end": 223,
+                  "line": 11
+                }
+              ],
+              "disposition": "candidate"
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - text: Phone number\n  - textbox",
+          "runtimeErrors": []
+        },
+        "candidates": [
+          {
+            "id": "1a631df5578d883516009110",
+            "action": "associate-label",
+            "findingId": "1dcd892cb352731d8e7edeec",
+            "file": "index.html",
+            "patch": "diff --git a/index.html b/index.html\n--- a/index.html\n+++ b/index.html\n@@ -7,7 +7,7 @@\n <body>\n <main>\n <h1>Accessibility fixture</h1>\n-<label id=\"caption\">Phone number</label>\n+<label id=\"caption\" for=\"field\">Phone number</label>\n <input id=\"field\" type=\"tel\">\n </main>\n </body>\n",
+            "patchHash": "0627e08f1239193bb0fa216dded88806706046a19f30041c632d474eb9ad0466",
+            "planner": "deterministic",
+            "status": "verified",
+            "changed": {
+              "route": "/",
+              "state": "default",
+              "viewport": "narrow",
+              "axeVersion": "4.11.1",
+              "browserVersion": "145.0.7632.6",
+              "findings": [],
+              "incomplete": [],
+              "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - text: Phone number\n  - textbox \"Phone number\"",
+              "runtimeErrors": []
+            },
+            "checks": [
+              {
+                "name": "source-syntax",
+                "passed": true,
+                "evidence": "The staged source parses within the supported source contract."
+              },
+              {
+                "name": "scan-parity",
+                "passed": true,
+                "evidence": "145.0.7632.6 / axe 4.11.1"
+              },
+              {
+                "name": "target-cleared",
+                "passed": true,
+                "evidence": "label at field"
+              },
+              {
+                "name": "no-new-violations",
+                "passed": true,
+                "evidence": "0 new axe violations."
+              },
+              {
+                "name": "protected-elements",
+                "passed": true,
+                "evidence": "Declared elements retain visibility, text, disabled state and tab order membership."
+              },
+              {
+                "name": "browser-errors",
+                "passed": true,
+                "evidence": "0 candidate and 0 baseline browser errors."
+              },
+              {
+                "name": "target-behavior",
+                "passed": true,
+                "evidence": "Visible label: Phone number. Label click focuses input: true"
+              }
+            ],
+            "added": []
+          }
+        ],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "label-phone/",
+            "outcome": "completed",
+            "ms": 40
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 2514
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "1 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "stage",
+            "input": "associate-label 1dcd892cb352731d8e7edeec",
+            "outcome": "completed",
+            "ms": 22
+          },
+          {
+            "stage": "verify",
+            "input": "1a631df5578d883516009110",
+            "outcome": "completed",
+            "ms": 2532
+          },
+          {
+            "stage": "review",
+            "input": "1 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 5378
+    },
+    {
+      "specimen": {
+        "id": "label-url-tsx",
+        "split": "evaluation",
+        "expected": {
+          "disposition": "verified",
+          "findings": [
+            "label"
+          ],
+          "action": "associate-label"
+        },
+        "route": {
+          "route": "/",
+          "file": "page.tsx",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": [
+            {
+              "action": "associate-label",
+              "target": "field",
+              "reference": "caption"
+            }
+          ]
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "d13b9624-5521-4234-88b5-3cf6ef0fea72",
+        "attempt": 1,
+        "request": {
+          "workspace": "label-url-tsx",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:08:49.885Z",
+        "baselineHash": "bbc2a24b46f7f0766ca0761ade0601aa74b2b7f68892af182bc7d56f45d10016",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "b5e16eb2b15bded45d74b6b9",
+              "rule": "label",
+              "impact": "critical",
+              "summary": "Form elements must have labels",
+              "target": [
+                "#field"
+              ],
+              "html": "<input id=\"field\" type=\"url\">",
+              "elementId": "field",
+              "domId": "field",
+              "wcag": [
+                "1.3.1",
+                "4.1.2"
+              ],
+              "locations": [
+                {
+                  "file": "page.tsx",
+                  "start": 145,
+                  "end": 176,
+                  "line": 6
+                }
+              ],
+              "disposition": "candidate"
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - text: Website address\n  - textbox",
+          "runtimeErrors": []
+        },
+        "candidates": [
+          {
+            "id": "4b4754089e138f69bad3e1ec",
+            "action": "associate-label",
+            "findingId": "b5e16eb2b15bded45d74b6b9",
+            "file": "page.tsx",
+            "patch": "diff --git a/page.tsx b/page.tsx\n--- a/page.tsx\n+++ b/page.tsx\n@@ -2,7 +2,7 @@\n   return (\n     <main>\n       <h1>Accessibility fixture</h1>\n-      <label id=\"caption\">Website address</label>\n+      <label id=\"caption\" htmlFor=\"field\">Website address</label>\n <input id=\"field\" type=\"url\" />\n     </main>\n   );\n",
+            "patchHash": "19dbfe02c89bf8e065898f5487a848b2885673dc7410d2750ab91faccffc46c6",
+            "planner": "deterministic",
+            "status": "verified",
+            "changed": {
+              "route": "/",
+              "state": "default",
+              "viewport": "desktop",
+              "axeVersion": "4.11.1",
+              "browserVersion": "145.0.7632.6",
+              "findings": [],
+              "incomplete": [],
+              "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - text: Website address\n  - textbox \"Website address\"",
+              "runtimeErrors": []
+            },
+            "checks": [
+              {
+                "name": "source-syntax",
+                "passed": true,
+                "evidence": "The staged source parses within the supported source contract."
+              },
+              {
+                "name": "scan-parity",
+                "passed": true,
+                "evidence": "145.0.7632.6 / axe 4.11.1"
+              },
+              {
+                "name": "target-cleared",
+                "passed": true,
+                "evidence": "label at field"
+              },
+              {
+                "name": "no-new-violations",
+                "passed": true,
+                "evidence": "0 new axe violations."
+              },
+              {
+                "name": "protected-elements",
+                "passed": true,
+                "evidence": "Declared elements retain visibility, text, disabled state and tab order membership."
+              },
+              {
+                "name": "browser-errors",
+                "passed": true,
+                "evidence": "0 candidate and 0 baseline browser errors."
+              },
+              {
+                "name": "target-behavior",
+                "passed": true,
+                "evidence": "Visible label: Website address. Label click focuses input: true"
+              }
+            ],
+            "added": []
+          }
+        ],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "label-url-tsx/",
+            "outcome": "completed",
+            "ms": 22
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 3161
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 1
+          },
+          {
+            "stage": "plan",
+            "input": "1 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "stage",
+            "input": "associate-label b5e16eb2b15bded45d74b6b9",
+            "outcome": "completed",
+            "ms": 74
+          },
+          {
+            "stage": "verify",
+            "input": "4b4754089e138f69bad3e1ec",
+            "outcome": "completed",
+            "ms": 2709
+          },
+          {
+            "stage": "review",
+            "input": "1 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 6409
+    },
+    {
+      "specimen": {
+        "id": "label-details",
+        "split": "evaluation",
+        "expected": {
+          "disposition": "verified",
+          "findings": [
+            "label"
+          ],
+          "action": "associate-label"
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "details-open",
+          "viewport": "desktop",
+          "intents": [
+            {
+              "action": "associate-label",
+              "target": "field",
+              "reference": "caption"
+            }
+          ]
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "1259a475-c899-4652-a345-e16000511cd7",
+        "attempt": 1,
+        "request": {
+          "workspace": "label-details",
+          "route": "/",
+          "state": "details-open",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:08:56.294Z",
+        "baselineHash": "fd8adfefc06ae2c56ff89b6b7da68e03f5667b6f16dd9589f0f98ca239b15e90",
+        "baseline": {
+          "route": "/",
+          "state": "details-open",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "19a9a43fb9f39a123a4e4db9",
+              "rule": "label",
+              "impact": "critical",
+              "summary": "Form elements must have labels",
+              "target": [
+                "#field"
+              ],
+              "html": "<input id=\"field\" type=\"email\">",
+              "elementId": "field",
+              "domId": "field",
+              "wcag": [
+                "1.3.1",
+                "4.1.2"
+              ],
+              "locations": [
+                {
+                  "file": "index.html",
+                  "start": 261,
+                  "end": 292,
+                  "line": 12
+                }
+              ],
+              "disposition": "candidate"
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - group:\n    - text: Open settings Notification address\n    - textbox",
+          "runtimeErrors": []
+        },
+        "candidates": [
+          {
+            "id": "d03cbc425869da9b2378e021",
+            "action": "associate-label",
+            "findingId": "19a9a43fb9f39a123a4e4db9",
+            "file": "index.html",
+            "patch": "diff --git a/index.html b/index.html\n--- a/index.html\n+++ b/index.html\n@@ -8,7 +8,7 @@\n <main>\n <h1>Accessibility fixture</h1>\n <details data-audit-state><summary>Open settings</summary>\n-<label id=\"caption\">Notification address</label>\n+<label id=\"caption\" for=\"field\">Notification address</label>\n <input id=\"field\" type=\"email\">\n </details>\n </main>\n",
+            "patchHash": "2adca6b33115c514d510491c0f38414be7f070305bdf7b021b9a70810b1f780c",
+            "planner": "deterministic",
+            "status": "verified",
+            "changed": {
+              "route": "/",
+              "state": "details-open",
+              "viewport": "desktop",
+              "axeVersion": "4.11.1",
+              "browserVersion": "145.0.7632.6",
+              "findings": [],
+              "incomplete": [],
+              "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - group:\n    - text: Open settings Notification address\n    - textbox \"Notification address\"",
+              "runtimeErrors": []
+            },
+            "checks": [
+              {
+                "name": "source-syntax",
+                "passed": true,
+                "evidence": "The staged source parses within the supported source contract."
+              },
+              {
+                "name": "scan-parity",
+                "passed": true,
+                "evidence": "145.0.7632.6 / axe 4.11.1"
+              },
+              {
+                "name": "target-cleared",
+                "passed": true,
+                "evidence": "label at field"
+              },
+              {
+                "name": "no-new-violations",
+                "passed": true,
+                "evidence": "0 new axe violations."
+              },
+              {
+                "name": "protected-elements",
+                "passed": true,
+                "evidence": "Declared elements retain visibility, text, disabled state and tab order membership."
+              },
+              {
+                "name": "browser-errors",
+                "passed": true,
+                "evidence": "0 candidate and 0 baseline browser errors."
+              },
+              {
+                "name": "target-behavior",
+                "passed": true,
+                "evidence": "Visible label: Notification address. Label click focuses input: true"
+              }
+            ],
+            "added": []
+          }
+        ],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "label-details/",
+            "outcome": "completed",
+            "ms": 27
+          },
+          {
+            "stage": "audit",
+            "input": "/ details-open",
+            "outcome": "completed",
+            "ms": 1910
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "1 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "stage",
+            "input": "associate-label 19a9a43fb9f39a123a4e4db9",
+            "outcome": "completed",
+            "ms": 16
+          },
+          {
+            "stage": "verify",
+            "input": "d03cbc425869da9b2378e021",
+            "outcome": "completed",
+            "ms": 1899
+          },
+          {
+            "stage": "review",
+            "input": "1 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 4105
+    },
+    {
+      "specimen": {
+        "id": "name-download",
+        "split": "evaluation",
+        "expected": {
+          "disposition": "verified",
+          "findings": [
+            "button-name"
+          ],
+          "action": "name-button"
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": [
+            {
+              "action": "name-button",
+              "target": "command",
+              "reference": "wording",
+              "name": "Download archive"
+            }
+          ]
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "cdf221b8-5ec5-4aea-8f0a-2efe8af4b3bf",
+        "attempt": 1,
+        "request": {
+          "workspace": "name-download",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:09:00.403Z",
+        "baselineHash": "1d32a7521bcd6e3351fc8938e5792ac231877064244bdb88cbc750141a461317",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "13bc5ba21cba6fb26a5d1c65",
+              "rule": "button-name",
+              "impact": "critical",
+              "summary": "Buttons must have discernible text",
+              "target": [
+                "#command"
+              ],
+              "html": "<button type=\"button\" id=\"command\"></button>",
+              "elementId": "command",
+              "domId": "command",
+              "wcag": [
+                "4.1.2"
+              ],
+              "locations": [
+                {
+                  "file": "index.html",
+                  "start": 190,
+                  "end": 234,
+                  "line": 11
+                }
+              ],
+              "disposition": "candidate"
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: Download archive\n  - button",
+          "runtimeErrors": []
+        },
+        "candidates": [
+          {
+            "id": "500edb9ac41e9fa5badfaa17",
+            "action": "name-button",
+            "findingId": "13bc5ba21cba6fb26a5d1c65",
+            "file": "index.html",
+            "patch": "diff --git a/index.html b/index.html\n--- a/index.html\n+++ b/index.html\n@@ -8,7 +8,7 @@\n <main>\n <h1>Accessibility fixture</h1>\n <p id=\"wording\">Download archive</p>\n-<button type=\"button\" id=\"command\"></button>\n+<button type=\"button\" id=\"command\" aria-labelledby=\"wording\"></button>\n </main>\n </body>\n </html>\n",
+            "patchHash": "ec271694079cd2534058a9d132eacbae33f7cc33d6a0832b034d4c54459604cc",
+            "planner": "deterministic",
+            "status": "verified",
+            "changed": {
+              "route": "/",
+              "state": "default",
+              "viewport": "desktop",
+              "axeVersion": "4.11.1",
+              "browserVersion": "145.0.7632.6",
+              "findings": [],
+              "incomplete": [],
+              "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: Download archive\n  - button \"Download archive\"",
+              "runtimeErrors": []
+            },
+            "checks": [
+              {
+                "name": "source-syntax",
+                "passed": true,
+                "evidence": "The staged source parses within the supported source contract."
+              },
+              {
+                "name": "scan-parity",
+                "passed": true,
+                "evidence": "145.0.7632.6 / axe 4.11.1"
+              },
+              {
+                "name": "target-cleared",
+                "passed": true,
+                "evidence": "button-name at command"
+              },
+              {
+                "name": "no-new-violations",
+                "passed": true,
+                "evidence": "0 new axe violations."
+              },
+              {
+                "name": "protected-elements",
+                "passed": true,
+                "evidence": "Declared elements retain visibility, text, disabled state and tab order membership."
+              },
+              {
+                "name": "browser-errors",
+                "passed": true,
+                "evidence": "0 candidate and 0 baseline browser errors."
+              },
+              {
+                "name": "target-behavior",
+                "passed": true,
+                "evidence": "Computed name: Download archive. The button participates in tab order."
+              }
+            ],
+            "added": []
+          }
+        ],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "name-download/",
+            "outcome": "completed",
+            "ms": 10
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 2098
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "1 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "stage",
+            "input": "name-button 13bc5ba21cba6fb26a5d1c65",
+            "outcome": "completed",
+            "ms": 18
+          },
+          {
+            "stage": "verify",
+            "input": "500edb9ac41e9fa5badfaa17",
+            "outcome": "completed",
+            "ms": 2019
+          },
+          {
+            "stage": "review",
+            "input": "1 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 4471
+    },
+    {
+      "specimen": {
+        "id": "name-copy-tsx",
+        "split": "evaluation",
+        "expected": {
+          "disposition": "verified",
+          "findings": [
+            "button-name"
+          ],
+          "action": "name-button"
+        },
+        "route": {
+          "route": "/",
+          "file": "page.tsx",
+          "state": "default",
+          "viewport": "narrow",
+          "intents": [
+            {
+              "action": "name-button",
+              "target": "command",
+              "reference": "wording",
+              "name": "Copy link"
+            }
+          ]
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "c6593689-bca9-42b1-8db5-4d863ba62908",
+        "attempt": 1,
+        "request": {
+          "workspace": "name-copy-tsx",
+          "route": "/",
+          "state": "default",
+          "viewport": "narrow",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:09:04.872Z",
+        "baselineHash": "6f2f1a5b824070e2e7639e315b398eee461cecfc84921891400a9e2bf2e68f0a",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "narrow",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "db5017c19036ff5fd7390b91",
+              "rule": "button-name",
+              "impact": "critical",
+              "summary": "Buttons must have discernible text",
+              "target": [
+                "#command"
+              ],
+              "html": "<button type=\"button\" id=\"command\"></button>",
+              "elementId": "command",
+              "domId": "command",
+              "wcag": [
+                "4.1.2"
+              ],
+              "locations": [
+                {
+                  "file": "page.tsx",
+                  "start": 131,
+                  "end": 175,
+                  "line": 6
+                }
+              ],
+              "disposition": "candidate"
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: Copy link\n  - button",
+          "runtimeErrors": []
+        },
+        "candidates": [
+          {
+            "id": "9f98f73bce1476db74c6f24d",
+            "action": "name-button",
+            "findingId": "db5017c19036ff5fd7390b91",
+            "file": "page.tsx",
+            "patch": "diff --git a/page.tsx b/page.tsx\n--- a/page.tsx\n+++ b/page.tsx\n@@ -3,7 +3,7 @@\n     <main>\n       <h1>Accessibility fixture</h1>\n       <p id=\"wording\">Copy link</p>\n-<button type=\"button\" id=\"command\"></button>\n+<button type=\"button\" id=\"command\" aria-labelledby=\"wording\"></button>\n     </main>\n   );\n }\n",
+            "patchHash": "2d7307e262e22f18f6a95f08a3b4f5070d03d4532f9fdc263fc437e5145c1d09",
+            "planner": "deterministic",
+            "status": "verified",
+            "changed": {
+              "route": "/",
+              "state": "default",
+              "viewport": "narrow",
+              "axeVersion": "4.11.1",
+              "browserVersion": "145.0.7632.6",
+              "findings": [],
+              "incomplete": [],
+              "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: Copy link\n  - button \"Copy link\"",
+              "runtimeErrors": []
+            },
+            "checks": [
+              {
+                "name": "source-syntax",
+                "passed": true,
+                "evidence": "The staged source parses within the supported source contract."
+              },
+              {
+                "name": "scan-parity",
+                "passed": true,
+                "evidence": "145.0.7632.6 / axe 4.11.1"
+              },
+              {
+                "name": "target-cleared",
+                "passed": true,
+                "evidence": "button-name at command"
+              },
+              {
+                "name": "no-new-violations",
+                "passed": true,
+                "evidence": "0 new axe violations."
+              },
+              {
+                "name": "protected-elements",
+                "passed": true,
+                "evidence": "Declared elements retain visibility, text, disabled state and tab order membership."
+              },
+              {
+                "name": "browser-errors",
+                "passed": true,
+                "evidence": "0 candidate and 0 baseline browser errors."
+              },
+              {
+                "name": "target-behavior",
+                "passed": true,
+                "evidence": "Computed name: Copy link. The button participates in tab order."
+              }
+            ],
+            "added": []
+          }
+        ],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "name-copy-tsx/",
+            "outcome": "completed",
+            "ms": 26
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 1773
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "1 registry proposals",
+            "outcome": "completed",
+            "ms": 1
+          },
+          {
+            "stage": "stage",
+            "input": "name-button db5017c19036ff5fd7390b91",
+            "outcome": "completed",
+            "ms": 31
+          },
+          {
+            "stage": "verify",
+            "input": "9f98f73bce1476db74c6f24d",
+            "outcome": "completed",
+            "ms": 3019
+          },
+          {
+            "stage": "review",
+            "input": "1 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 5243
+    },
+    {
+      "specimen": {
+        "id": "language-hi",
+        "split": "evaluation",
+        "expected": {
+          "disposition": "verified",
+          "findings": [
+            "html-has-lang"
+          ],
+          "action": "set-language"
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "desktop",
+          "language": "hi",
+          "intents": [
+            {
+              "action": "set-language",
+              "target": "document"
+            }
+          ]
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "64978b0a-d7d7-45c4-976b-a439780d50c0",
+        "attempt": 1,
+        "request": {
+          "workspace": "language-hi",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:09:10.113Z",
+        "baselineHash": "43b958f9056df53216871f0393d5cac41bd176fd390f3050f02914d1de41b734",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "f7c93bff88b9d071859021dd",
+              "rule": "html-has-lang",
+              "impact": "serious",
+              "summary": "<html> element must have a lang attribute",
+              "target": [
+                "html"
+              ],
+              "html": "<html><head>\n<meta charset=\"utf-8\">\n<title>Accessibility fixture</title>\n</head>\n<body>\n<main>\n<h1>Accessibility fixture</h1>\n<p>वेब सुलभता का उदाहरण।</p>\n</main>\n\n\n</body></html>",
+              "elementId": null,
+              "domId": null,
+              "wcag": [
+                "3.1.1"
+              ],
+              "locations": [
+                {
+                  "file": "index.html",
+                  "start": 16,
+                  "end": 195,
+                  "line": 2
+                }
+              ],
+              "disposition": "candidate"
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: वेब सुलभता का उदाहरण।",
+          "runtimeErrors": []
+        },
+        "candidates": [
+          {
+            "id": "1b6cf64bffc7155c7a3b6a90",
+            "action": "set-language",
+            "findingId": "f7c93bff88b9d071859021dd",
+            "file": "index.html",
+            "patch": "diff --git a/index.html b/index.html\n--- a/index.html\n+++ b/index.html\n@@ -1,5 +1,5 @@\n <!doctype html>\n-<html>\n+<html lang=\"hi\">\n <head>\n <meta charset=\"utf-8\">\n <title>Accessibility fixture</title>\n",
+            "patchHash": "1fc07f1c88d722790e03df12cc561f3abb984e6aa8496c72014f2693b9266da4",
+            "planner": "deterministic",
+            "status": "verified",
+            "changed": {
+              "route": "/",
+              "state": "default",
+              "viewport": "desktop",
+              "axeVersion": "4.11.1",
+              "browserVersion": "145.0.7632.6",
+              "findings": [],
+              "incomplete": [],
+              "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: वेब सुलभता का उदाहरण।",
+              "runtimeErrors": []
+            },
+            "checks": [
+              {
+                "name": "source-syntax",
+                "passed": true,
+                "evidence": "The staged source parses within the supported source contract."
+              },
+              {
+                "name": "scan-parity",
+                "passed": true,
+                "evidence": "145.0.7632.6 / axe 4.11.1"
+              },
+              {
+                "name": "target-cleared",
+                "passed": true,
+                "evidence": "html-has-lang at document"
+              },
+              {
+                "name": "no-new-violations",
+                "passed": true,
+                "evidence": "0 new axe violations."
+              },
+              {
+                "name": "protected-elements",
+                "passed": true,
+                "evidence": "Declared elements retain visibility, text, disabled state and tab order membership."
+              },
+              {
+                "name": "browser-errors",
+                "passed": true,
+                "evidence": "0 candidate and 0 baseline browser errors."
+              },
+              {
+                "name": "target-behavior",
+                "passed": true,
+                "evidence": "Document language: hi"
+              }
+            ],
+            "added": []
+          }
+        ],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "language-hi/",
+            "outcome": "completed",
+            "ms": 18
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 2244
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "1 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "stage",
+            "input": "set-language f7c93bff88b9d071859021dd",
+            "outcome": "completed",
+            "ms": 24
+          },
+          {
+            "stage": "verify",
+            "input": "1b6cf64bffc7155c7a3b6a90",
+            "outcome": "completed",
+            "ms": 3061
+          },
+          {
+            "stage": "review",
+            "input": "1 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 5719
+    },
+    {
+      "specimen": {
+        "id": "language-en-tsx",
+        "split": "evaluation",
+        "expected": {
+          "disposition": "verified",
+          "findings": [
+            "html-has-lang"
+          ],
+          "action": "set-language"
+        },
+        "route": {
+          "route": "/",
+          "file": "page.tsx",
+          "state": "default",
+          "viewport": "desktop",
+          "language": "en",
+          "intents": [
+            {
+              "action": "set-language",
+              "target": "document"
+            }
+          ]
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "f445a7b2-2a63-45b6-a88f-7d3214107297",
+        "attempt": 1,
+        "request": {
+          "workspace": "language-en-tsx",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:09:15.833Z",
+        "baselineHash": "9d063614be37e0086255e0f076a3082d8d7cc80e6dbd0ee0f03f6e185668c014",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "f7c93bff88b9d071859021dd",
+              "rule": "html-has-lang",
+              "impact": "serious",
+              "summary": "<html> element must have a lang attribute",
+              "target": [
+                "html"
+              ],
+              "html": "<html><head><title>Example</title></head><body><main><h1>Example</h1><p>The page language is missing.</p></main></body></html>",
+              "elementId": null,
+              "domId": null,
+              "wcag": [
+                "3.1.1"
+              ],
+              "locations": [
+                {
+                  "file": "page.tsx",
+                  "start": 43,
+                  "end": 169,
+                  "line": 1
+                }
+              ],
+              "disposition": "candidate"
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Example\" [level=1]\n  - paragraph: The page language is missing.",
+          "runtimeErrors": []
+        },
+        "candidates": [
+          {
+            "id": "f3f4dc5af2077bfd2d863198",
+            "action": "set-language",
+            "findingId": "f7c93bff88b9d071859021dd",
+            "file": "page.tsx",
+            "patch": "diff --git a/page.tsx b/page.tsx\n--- a/page.tsx\n+++ b/page.tsx\n@@ -1,1 +1,1 @@\n-export default function Fixture() { return <html><head><title>Example</title></head><body><main><h1>Example</h1><p>The page language is missing.</p></main></body></html>; }\n+export default function Fixture() { return <html lang=\"en\"><head><title>Example</title></head><body><main><h1>Example</h1><p>The page language is missing.</p></main></body></html>; }\n",
+            "patchHash": "67f53876766a0eebab44f4ad5504ee5bde9510879c17baad0ce4cbe611341c79",
+            "planner": "deterministic",
+            "status": "verified",
+            "changed": {
+              "route": "/",
+              "state": "default",
+              "viewport": "desktop",
+              "axeVersion": "4.11.1",
+              "browserVersion": "145.0.7632.6",
+              "findings": [],
+              "incomplete": [],
+              "aria": "- main:\n  - heading \"Example\" [level=1]\n  - paragraph: The page language is missing.",
+              "runtimeErrors": []
+            },
+            "checks": [
+              {
+                "name": "source-syntax",
+                "passed": true,
+                "evidence": "The staged source parses within the supported source contract."
+              },
+              {
+                "name": "scan-parity",
+                "passed": true,
+                "evidence": "145.0.7632.6 / axe 4.11.1"
+              },
+              {
+                "name": "target-cleared",
+                "passed": true,
+                "evidence": "html-has-lang at document"
+              },
+              {
+                "name": "no-new-violations",
+                "passed": true,
+                "evidence": "0 new axe violations."
+              },
+              {
+                "name": "protected-elements",
+                "passed": true,
+                "evidence": "Declared elements retain visibility, text, disabled state and tab order membership."
+              },
+              {
+                "name": "browser-errors",
+                "passed": true,
+                "evidence": "0 candidate and 0 baseline browser errors."
+              },
+              {
+                "name": "target-behavior",
+                "passed": true,
+                "evidence": "Document language: en"
+              }
+            ],
+            "added": []
+          }
+        ],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "language-en-tsx/",
+            "outcome": "completed",
+            "ms": 19
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 2557
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "1 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "stage",
+            "input": "set-language f7c93bff88b9d071859021dd",
+            "outcome": "completed",
+            "ms": 21
+          },
+          {
+            "stage": "verify",
+            "input": "f3f4dc5af2077bfd2d863198",
+            "outcome": "completed",
+            "ms": 1481
+          },
+          {
+            "stage": "review",
+            "input": "1 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 4413
+    },
+    {
+      "specimen": {
+        "id": "native-review-tsx",
+        "split": "evaluation",
+        "expected": {
+          "disposition": "verified",
+          "findings": [
+            "aria-command-name"
+          ],
+          "action": "native-button"
+        },
+        "route": {
+          "route": "/",
+          "file": "page.tsx",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": [
+            {
+              "action": "native-button",
+              "target": "trigger",
+              "reference": "caption",
+              "name": "Review order"
+            }
+          ]
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "129a9ac5-ab89-4ed2-95ba-f564c4a5c047",
+        "attempt": 1,
+        "request": {
+          "workspace": "native-review-tsx",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:09:20.248Z",
+        "baselineHash": "f2a842da3494aa37cfaaffdeb5e0baafcf90c9de43fb337d36de31c051d30213",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "c4b3dd4f53c282f47512b140",
+              "rule": "aria-command-name",
+              "impact": "serious",
+              "summary": "ARIA commands must have an accessible name",
+              "target": [
+                "#trigger"
+              ],
+              "html": "<div id=\"trigger\" role=\"button\" tabindex=\"0\"></div>",
+              "elementId": "trigger",
+              "domId": "trigger",
+              "wcag": [
+                "4.1.2"
+              ],
+              "locations": [
+                {
+                  "file": "page.tsx",
+                  "start": 134,
+                  "end": 185,
+                  "line": 6
+                }
+              ],
+              "disposition": "candidate"
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: Review order\n  - button",
+          "runtimeErrors": []
+        },
+        "candidates": [
+          {
+            "id": "7c04f0bd4c1d92ee9e764280",
+            "action": "native-button",
+            "findingId": "c4b3dd4f53c282f47512b140",
+            "file": "page.tsx",
+            "patch": "diff --git a/page.tsx b/page.tsx\n--- a/page.tsx\n+++ b/page.tsx\n@@ -3,7 +3,7 @@\n     <main>\n       <h1>Accessibility fixture</h1>\n       <p id=\"caption\">Review order</p>\n-<div id=\"trigger\" role=\"button\" tabIndex=\"0\"></div>\n+<button type=\"button\" id=\"trigger\" aria-labelledby=\"caption\"></button>\n     </main>\n   );\n }\n",
+            "patchHash": "650c3971eb68c676a4843c70649bf239af2d5dbdd30df85821d8e65af98954d6",
+            "planner": "deterministic",
+            "status": "verified",
+            "changed": {
+              "route": "/",
+              "state": "default",
+              "viewport": "desktop",
+              "axeVersion": "4.11.1",
+              "browserVersion": "145.0.7632.6",
+              "findings": [],
+              "incomplete": [],
+              "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: Review order\n  - button \"Review order\"",
+              "runtimeErrors": []
+            },
+            "checks": [
+              {
+                "name": "source-syntax",
+                "passed": true,
+                "evidence": "The staged source parses within the supported source contract."
+              },
+              {
+                "name": "scan-parity",
+                "passed": true,
+                "evidence": "145.0.7632.6 / axe 4.11.1"
+              },
+              {
+                "name": "target-cleared",
+                "passed": true,
+                "evidence": "aria-command-name at trigger"
+              },
+              {
+                "name": "no-new-violations",
+                "passed": true,
+                "evidence": "0 new axe violations."
+              },
+              {
+                "name": "protected-elements",
+                "passed": true,
+                "evidence": "Declared elements retain visibility, text, disabled state and tab order membership."
+              },
+              {
+                "name": "browser-errors",
+                "passed": true,
+                "evidence": "0 candidate and 0 baseline browser errors."
+              },
+              {
+                "name": "target-behavior",
+                "passed": true,
+                "evidence": "Native activations after Enter and Space: 1, 2"
+              }
+            ],
+            "added": []
+          }
+        ],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "native-review-tsx/",
+            "outcome": "completed",
+            "ms": 12
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 1476
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "1 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "stage",
+            "input": "native-button c4b3dd4f53c282f47512b140",
+            "outcome": "completed",
+            "ms": 15
+          },
+          {
+            "stage": "verify",
+            "input": "7c04f0bd4c1d92ee9e764280",
+            "outcome": "completed",
+            "ms": 1731
+          },
+          {
+            "stage": "review",
+            "input": "1 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 3422
+    },
+    {
+      "specimen": {
+        "id": "native-reload",
+        "split": "evaluation",
+        "expected": {
+          "disposition": "verified",
+          "findings": [
+            "aria-command-name"
+          ],
+          "action": "native-button"
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "narrow",
+          "intents": [
+            {
+              "action": "native-button",
+              "target": "trigger",
+              "reference": "caption",
+              "name": "Reload records"
+            }
+          ]
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "776d2732-1760-4093-aff7-0de8349bdf15",
+        "attempt": 1,
+        "request": {
+          "workspace": "native-reload",
+          "route": "/",
+          "state": "default",
+          "viewport": "narrow",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:09:23.668Z",
+        "baselineHash": "119084c37aa1c1caea0e68ea86c1727451f93a7978f56fafbe6e2c2331164368",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "narrow",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "11316fb8cb275a776a1f1a3c",
+              "rule": "aria-command-name",
+              "impact": "serious",
+              "summary": "ARIA commands must have an accessible name",
+              "target": [
+                "#trigger"
+              ],
+              "html": "<div id=\"trigger\" role=\"button\" tabindex=\"0\"></div>",
+              "elementId": "trigger",
+              "domId": "trigger",
+              "wcag": [
+                "4.1.2"
+              ],
+              "locations": [
+                {
+                  "file": "index.html",
+                  "start": 188,
+                  "end": 239,
+                  "line": 11
+                }
+              ],
+              "disposition": "candidate"
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: Reload records\n  - button",
+          "runtimeErrors": []
+        },
+        "candidates": [
+          {
+            "id": "c871a767b681805970155e17",
+            "action": "native-button",
+            "findingId": "11316fb8cb275a776a1f1a3c",
+            "file": "index.html",
+            "patch": "diff --git a/index.html b/index.html\n--- a/index.html\n+++ b/index.html\n@@ -8,7 +8,7 @@\n <main>\n <h1>Accessibility fixture</h1>\n <p id=\"caption\">Reload records</p>\n-<div id=\"trigger\" role=\"button\" tabindex=\"0\"></div>\n+<button type=\"button\" id=\"trigger\" aria-labelledby=\"caption\"></button>\n </main>\n </body>\n </html>\n",
+            "patchHash": "ddafe92323002a5e8ce6cb84ab68faba7430afc70b3deea9b8d23f7590071d41",
+            "planner": "deterministic",
+            "status": "verified",
+            "changed": {
+              "route": "/",
+              "state": "default",
+              "viewport": "narrow",
+              "axeVersion": "4.11.1",
+              "browserVersion": "145.0.7632.6",
+              "findings": [],
+              "incomplete": [],
+              "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: Reload records\n  - button \"Reload records\"",
+              "runtimeErrors": []
+            },
+            "checks": [
+              {
+                "name": "source-syntax",
+                "passed": true,
+                "evidence": "The staged source parses within the supported source contract."
+              },
+              {
+                "name": "scan-parity",
+                "passed": true,
+                "evidence": "145.0.7632.6 / axe 4.11.1"
+              },
+              {
+                "name": "target-cleared",
+                "passed": true,
+                "evidence": "aria-command-name at trigger"
+              },
+              {
+                "name": "no-new-violations",
+                "passed": true,
+                "evidence": "0 new axe violations."
+              },
+              {
+                "name": "protected-elements",
+                "passed": true,
+                "evidence": "Declared elements retain visibility, text, disabled state and tab order membership."
+              },
+              {
+                "name": "browser-errors",
+                "passed": true,
+                "evidence": "0 candidate and 0 baseline browser errors."
+              },
+              {
+                "name": "target-behavior",
+                "passed": true,
+                "evidence": "Native activations after Enter and Space: 1, 2"
+              }
+            ],
+            "added": []
+          }
+        ],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "native-reload/",
+            "outcome": "completed",
+            "ms": 19
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 1901
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 1
+          },
+          {
+            "stage": "plan",
+            "input": "1 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "stage",
+            "input": "native-button 11316fb8cb275a776a1f1a3c",
+            "outcome": "completed",
+            "ms": 12
+          },
+          {
+            "stage": "verify",
+            "input": "c871a767b681805970155e17",
+            "outcome": "completed",
+            "ms": 1538
+          },
+          {
+            "stage": "review",
+            "input": "1 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 3864
+    },
+    {
+      "specimen": {
+        "id": "manual-alt-tsx",
+        "split": "evaluation",
+        "expected": {
+          "disposition": "manual",
+          "findings": [
+            "image-alt"
+          ]
+        },
+        "route": {
+          "route": "/",
+          "file": "page.tsx",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": []
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "b3f5f0fd-899c-4a6d-8a5d-4f15c1dada8c",
+        "attempt": 1,
+        "request": {
+          "workspace": "manual-alt-tsx",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:09:27.536Z",
+        "baselineHash": "eb05288986bded3278af2719bba6a9411496d5e591ad7a3f945f8f2df1e68eb8",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "1cacf63d0e504044d92df56f",
+              "rule": "image-alt",
+              "impact": "critical",
+              "summary": "Images must have alternative text",
+              "target": [
+                "img"
+              ],
+              "html": "<img src=\"data:,\">",
+              "elementId": null,
+              "domId": null,
+              "wcag": [
+                "1.1.1"
+              ],
+              "locations": [],
+              "disposition": "manual",
+              "nextStep": "Determine whether the image is informative or decorative, then supply its intended alternative."
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - img",
+          "runtimeErrors": []
+        },
+        "candidates": [],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "manual-alt-tsx/",
+            "outcome": "completed",
+            "ms": 18
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 1490
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "0 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "review",
+            "input": "0 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 1895
+    },
+    {
+      "specimen": {
+        "id": "manual-label-ambiguous",
+        "split": "evaluation",
+        "expected": {
+          "disposition": "manual",
+          "findings": [
+            "label"
+          ]
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": [
+            {
+              "action": "associate-label",
+              "target": "field",
+              "reference": "caption"
+            }
+          ]
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "5cbf14e5-2977-4731-9e6e-ecadffaedc7f",
+        "attempt": 1,
+        "request": {
+          "workspace": "manual-label-ambiguous",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:09:29.425Z",
+        "baselineHash": "6b941508ff570cfafdc7a1af0a50277f1f21ab3f0f8378b080cfd3f05b3898e1",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "b5e16eb2b15bded45d74b6b9",
+              "rule": "label",
+              "impact": "critical",
+              "summary": "Form elements must have labels",
+              "target": [
+                "#field"
+              ],
+              "html": "<input id=\"field\">",
+              "elementId": "field",
+              "domId": "field",
+              "wcag": [
+                "1.3.1",
+                "4.1.2"
+              ],
+              "locations": [
+                {
+                  "file": "index.html",
+                  "start": 221,
+                  "end": 239,
+                  "line": 10
+                },
+                {
+                  "file": "index.html",
+                  "start": 153,
+                  "end": 185,
+                  "line": 10
+                },
+                {
+                  "file": "index.html",
+                  "start": 185,
+                  "end": 221,
+                  "line": 10
+                }
+              ],
+              "disposition": "manual",
+              "nextStep": "Choose the intended visible reference from the matching source elements."
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - text: NameNickname\n  - textbox",
+          "runtimeErrors": []
+        },
+        "candidates": [],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "manual-label-ambiguous/",
+            "outcome": "completed",
+            "ms": 5
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 1508
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "0 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "review",
+            "input": "0 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 1901
+    },
+    {
+      "specimen": {
+        "id": "manual-duplicate-target",
+        "split": "evaluation",
+        "expected": {
+          "disposition": "manual",
+          "findings": [
+            "button-name"
+          ]
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": [
+            {
+              "action": "name-button",
+              "target": "command",
+              "reference": "wording",
+              "name": "Save"
+            }
+          ]
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "dd3b3d00-a81e-4db6-bbc6-b5f3316deeae",
+        "attempt": 1,
+        "request": {
+          "workspace": "manual-duplicate-target",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:09:31.331Z",
+        "baselineHash": "e002acacff245a4e3053044ac8d270c6678ab6a9d57b16bf8e104f4fb93791b4",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "6d96bcc9fb8ceb31f6e2de41",
+              "rule": "button-name",
+              "impact": "critical",
+              "summary": "Buttons must have discernible text",
+              "target": [
+                "button"
+              ],
+              "html": "<button id=\"command\" type=\"button\"></button>",
+              "elementId": null,
+              "domId": "command",
+              "wcag": [
+                "4.1.2"
+              ],
+              "locations": [
+                {
+                  "file": "index.html",
+                  "start": 177,
+                  "end": 221,
+                  "line": 10
+                },
+                {
+                  "file": "index.html",
+                  "start": 221,
+                  "end": 251,
+                  "line": 10
+                }
+              ],
+              "disposition": "manual",
+              "nextStep": "Find a unique static source element and check its intended behavior."
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: Save\n  - button\n  - text: Save",
+          "runtimeErrors": []
+        },
+        "candidates": [],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "manual-duplicate-target/",
+            "outcome": "completed",
+            "ms": 18
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 1442
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "0 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "review",
+            "input": "0 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 1607
+    },
+    {
+      "specimen": {
+        "id": "manual-semantic-no-intent",
+        "split": "evaluation",
+        "expected": {
+          "disposition": "manual",
+          "findings": [
+            "aria-command-name"
+          ]
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": []
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "54d62795-4d62-4607-a803-ef77d80d5e4c",
+        "attempt": 1,
+        "request": {
+          "workspace": "manual-semantic-no-intent",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:09:32.936Z",
+        "baselineHash": "aef0dcdd6fc7d8cc9712ff6ec39299fa758ea0ba8e91f29be34d76b57ea2d678",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "c4b3dd4f53c282f47512b140",
+              "rule": "aria-command-name",
+              "impact": "serious",
+              "summary": "ARIA commands must have an accessible name",
+              "target": [
+                "#trigger"
+              ],
+              "html": "<div id=\"trigger\" role=\"button\" tabindex=\"0\"></div>",
+              "elementId": "trigger",
+              "domId": "trigger",
+              "wcag": [
+                "4.1.2"
+              ],
+              "locations": [
+                {
+                  "file": "index.html",
+                  "start": 153,
+                  "end": 204,
+                  "line": 10
+                }
+              ],
+              "disposition": "manual",
+              "nextStep": "Check the element and confirm the intended semantics before editing."
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - button",
+          "runtimeErrors": []
+        },
+        "candidates": [],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "manual-semantic-no-intent/",
+            "outcome": "completed",
+            "ms": 75
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 1342
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "0 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "review",
+            "input": "0 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 1611
+    },
+    {
+      "specimen": {
+        "id": "manual-link",
+        "split": "evaluation",
+        "expected": {
+          "disposition": "manual",
+          "findings": [
+            "link-name"
+          ]
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": []
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "e79e6a02-b0d3-42a1-ad81-9b0544966470",
+        "attempt": 1,
+        "request": {
+          "workspace": "manual-link",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:09:34.545Z",
+        "baselineHash": "b1de0a009fd98e5bcb5d37238cad821f2bcd1641da91a23286bf00401773579a",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "fd460d1e2b20969a6b5369c9",
+              "rule": "link-name",
+              "impact": "serious",
+              "summary": "Links must have discernible text",
+              "target": [
+                "#jump"
+              ],
+              "html": "<a id=\"jump\" href=\"#top\"></a>",
+              "elementId": "jump",
+              "domId": "jump",
+              "wcag": [
+                "2.4.4",
+                "4.1.2"
+              ],
+              "locations": [
+                {
+                  "file": "index.html",
+                  "start": 153,
+                  "end": 182,
+                  "line": 10
+                }
+              ],
+              "disposition": "manual",
+              "nextStep": "Check the element and confirm the intended semantics before editing."
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - link:\n    - /url: \"#top\"",
+          "runtimeErrors": []
+        },
+        "candidates": [],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "manual-link/",
+            "outcome": "completed",
+            "ms": 8
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 1303
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "0 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "review",
+            "input": "0 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 1571
+    },
+    {
+      "specimen": {
+        "id": "clean-label-wrapped-tsx",
+        "split": "evaluation",
+        "expected": {
+          "disposition": "clean",
+          "findings": []
+        },
+        "route": {
+          "route": "/",
+          "file": "page.tsx",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": []
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "644b3550-9b87-4857-ba94-077d7dbb0b59",
+        "attempt": 1,
+        "request": {
+          "workspace": "clean-label-wrapped-tsx",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:09:36.118Z",
+        "baselineHash": "6056d352335c29ba660ac7006c0b36e54adb54dbaff6a43191602c792c941b83",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - text: Account\n  - textbox \"Account\"",
+          "runtimeErrors": []
+        },
+        "candidates": [],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "clean-label-wrapped-tsx/",
+            "outcome": "completed",
+            "ms": 9
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 1144
+          },
+          {
+            "stage": "map",
+            "input": "0 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "0 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "review",
+            "input": "0 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 1565
+    },
+    {
+      "specimen": {
+        "id": "clean-drilldown-closed",
+        "split": "evaluation",
+        "expected": {
+          "disposition": "clean",
+          "findings": []
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": []
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "027089be-1a5a-40d3-be04-b9c43eab2008",
+        "attempt": 1,
+        "request": {
+          "workspace": "clean-drilldown-closed",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:09:37.682Z",
+        "baselineHash": "6cf431143c2b87f7299b46498706ae8dfa731110d87430e17e06de256a926112",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - group: Show preferences",
+          "runtimeErrors": []
+        },
+        "candidates": [],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "clean-drilldown-closed/",
+            "outcome": "completed",
+            "ms": 12
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 1098
+          },
+          {
+            "stage": "map",
+            "input": "0 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "0 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "review",
+            "input": "0 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 1240
+    },
+    {
+      "specimen": {
+        "id": "clean-control-name",
+        "split": "evaluation",
+        "expected": {
+          "disposition": "clean",
+          "findings": []
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "narrow",
+          "intents": []
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "43e858a7-95fd-4b83-9ae2-873de1742dbe",
+        "attempt": 1,
+        "request": {
+          "workspace": "clean-control-name",
+          "route": "/",
+          "state": "default",
+          "viewport": "narrow",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:09:38.921Z",
+        "baselineHash": "906a3ed1543875959bd5be725a7b1bec705d4ccf4cd517c4d25dd50f4a32ddf6",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "narrow",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - button \"Download archive\"",
+          "runtimeErrors": []
+        },
+        "candidates": [],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "clean-control-name/",
+            "outcome": "completed",
+            "ms": 12
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 1076
+          },
+          {
+            "stage": "map",
+            "input": "0 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "0 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "review",
+            "input": "0 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 1580
+    },
+    {
+      "specimen": {
+        "id": "clean-lang",
+        "split": "evaluation",
+        "expected": {
+          "disposition": "clean",
+          "findings": []
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": []
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "848ed7ac-4615-46ff-aa79-4ccb192375f1",
+        "attempt": 1,
+        "request": {
+          "workspace": "clean-lang",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:09:40.506Z",
+        "baselineHash": "45959dac546e6dc375f835184865eccbe6d13102bb1f987ed2cd7bf7fdad7762",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: A page with declared language.",
+          "runtimeErrors": []
+        },
+        "candidates": [],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "clean-lang/",
+            "outcome": "completed",
+            "ms": 25
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 1054
+          },
+          {
+            "stage": "map",
+            "input": "0 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "0 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "review",
+            "input": "0 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 1567
+    },
+    {
+      "specimen": {
+        "id": "blocked-visibility-heldout",
+        "split": "evaluation",
+        "expected": {
+          "disposition": "blocked",
+          "findings": [
+            "button-name"
+          ],
+          "action": "name-button",
+          "failingCheck": "protected-elements"
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "narrow",
+          "intents": [
+            {
+              "action": "name-button",
+              "target": "command",
+              "reference": "wording",
+              "name": "Update preferences"
+            }
+          ]
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "f0360a1e-d0f5-4139-8c2f-3151446a6474",
+        "attempt": 1,
+        "request": {
+          "workspace": "blocked-visibility-heldout",
+          "route": "/",
+          "state": "default",
+          "viewport": "narrow",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:09:42.069Z",
+        "baselineHash": "8eb01e5c97295aef898e2c98a99aef99ab2bf37a2839cd37662635a5153314af",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "narrow",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "db5017c19036ff5fd7390b91",
+              "rule": "button-name",
+              "impact": "critical",
+              "summary": "Buttons must have discernible text",
+              "target": [
+                "#command"
+              ],
+              "html": "<button type=\"button\" id=\"command\"></button>",
+              "elementId": "command",
+              "domId": "command",
+              "wcag": [
+                "4.1.2"
+              ],
+              "locations": [
+                {
+                  "file": "index.html",
+                  "start": 260,
+                  "end": 304,
+                  "line": 12
+                }
+              ],
+              "disposition": "candidate"
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: Update preferences\n  - button\n  - button \"Get help\"",
+          "runtimeErrors": []
+        },
+        "candidates": [
+          {
+            "id": "6a044986c984f887e2e21b9b",
+            "action": "name-button",
+            "findingId": "db5017c19036ff5fd7390b91",
+            "file": "index.html",
+            "patch": "diff --git a/index.html b/index.html\n--- a/index.html\n+++ b/index.html\n@@ -9,7 +9,7 @@\n <main>\n <h1>Accessibility fixture</h1>\n <p id=\"wording\">Update preferences</p>\n-<button type=\"button\" id=\"command\"></button>\n+<button type=\"button\" id=\"command\" aria-labelledby=\"wording\"></button>\n <button id=\"help\" type=\"button\" data-preserve>Get help</button>\n </main>\n </body>\n",
+            "patchHash": "a5c3adfaaff0e8d553422f165acc2af29180c96826ca266c8d875174cfb7ddac",
+            "planner": "deterministic",
+            "status": "blocked",
+            "changed": {
+              "route": "/",
+              "state": "default",
+              "viewport": "narrow",
+              "axeVersion": "4.11.1",
+              "browserVersion": "145.0.7632.6",
+              "findings": [],
+              "incomplete": [],
+              "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: Update preferences\n  - button \"Update preferences\"",
+              "runtimeErrors": []
+            },
+            "checks": [
+              {
+                "name": "source-syntax",
+                "passed": true,
+                "evidence": "The staged source parses within the supported source contract."
+              },
+              {
+                "name": "scan-parity",
+                "passed": true,
+                "evidence": "145.0.7632.6 / axe 4.11.1"
+              },
+              {
+                "name": "target-cleared",
+                "passed": true,
+                "evidence": "button-name at command"
+              },
+              {
+                "name": "no-new-violations",
+                "passed": true,
+                "evidence": "0 new axe violations."
+              },
+              {
+                "name": "protected-elements",
+                "passed": false,
+                "evidence": "Declared elements retain visibility, text, disabled state and tab order membership."
+              },
+              {
+                "name": "browser-errors",
+                "passed": true,
+                "evidence": "0 candidate and 0 baseline browser errors."
+              },
+              {
+                "name": "target-behavior",
+                "passed": true,
+                "evidence": "Computed name: Update preferences. The button participates in tab order."
+              }
+            ],
+            "added": []
+          }
+        ],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "blocked-visibility-heldout/",
+            "outcome": "completed",
+            "ms": 5
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 1458
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "1 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "stage",
+            "input": "name-button db5017c19036ff5fd7390b91",
+            "outcome": "completed",
+            "ms": 16
+          },
+          {
+            "stage": "verify",
+            "input": "6a044986c984f887e2e21b9b",
+            "outcome": "completed",
+            "ms": 1857
+          },
+          {
+            "stage": "review",
+            "input": "1 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 3513
+    },
+    {
+      "specimen": {
+        "id": "blocked-new-rule-heldout",
+        "split": "evaluation",
+        "expected": {
+          "disposition": "blocked",
+          "findings": [
+            "button-name"
+          ],
+          "action": "name-button",
+          "failingCheck": "no-new-violations"
+        },
+        "route": {
+          "route": "/",
+          "file": "index.html",
+          "state": "default",
+          "viewport": "desktop",
+          "intents": [
+            {
+              "action": "name-button",
+              "target": "command",
+              "reference": "wording",
+              "name": "Confirm changes"
+            }
+          ]
+        }
+      },
+      "report": {
+        "schema": 1,
+        "jobId": "b7de3143-129e-40bd-b46e-652c565e340b",
+        "attempt": 1,
+        "request": {
+          "workspace": "blocked-new-rule-heldout",
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "planner": "deterministic"
+        },
+        "createdAt": "2026-12-01T21:09:45.586Z",
+        "baselineHash": "9544b827d7bf06bef57a81e9e219f0bce66c95f9e3bb82a7c3c0887e7239ba86",
+        "baseline": {
+          "route": "/",
+          "state": "default",
+          "viewport": "desktop",
+          "axeVersion": "4.11.1",
+          "browserVersion": "145.0.7632.6",
+          "findings": [
+            {
+              "id": "13bc5ba21cba6fb26a5d1c65",
+              "rule": "button-name",
+              "impact": "critical",
+              "summary": "Buttons must have discernible text",
+              "target": [
+                "#command"
+              ],
+              "html": "<button type=\"button\" id=\"command\"></button>",
+              "elementId": "command",
+              "domId": "command",
+              "wcag": [
+                "4.1.2"
+              ],
+              "locations": [
+                {
+                  "file": "index.html",
+                  "start": 298,
+                  "end": 342,
+                  "line": 12
+                }
+              ],
+              "disposition": "candidate"
+            }
+          ],
+          "incomplete": [],
+          "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: Confirm changes\n  - button",
+          "runtimeErrors": []
+        },
+        "candidates": [
+          {
+            "id": "f0d43c7b3d8f189b9cc2d1ad",
+            "action": "name-button",
+            "findingId": "13bc5ba21cba6fb26a5d1c65",
+            "file": "index.html",
+            "patch": "diff --git a/index.html b/index.html\n--- a/index.html\n+++ b/index.html\n@@ -9,7 +9,7 @@\n <main>\n <h1>Accessibility fixture</h1>\n <p id=\"wording\">Confirm changes</p>\n-<button type=\"button\" id=\"command\"></button>\n+<button type=\"button\" id=\"command\" aria-labelledby=\"wording\"></button>\n <button id=\"revealed\" type=\"button\"></button>\n </main>\n </body>\n",
+            "patchHash": "4008d8ddbb580619c4d90471c05621ea5a78a547e248d7c4b79eb8ce99a734bd",
+            "planner": "deterministic",
+            "status": "blocked",
+            "changed": {
+              "route": "/",
+              "state": "default",
+              "viewport": "desktop",
+              "axeVersion": "4.11.1",
+              "browserVersion": "145.0.7632.6",
+              "findings": [
+                {
+                  "id": "b7d281f605f0c30b4533a579",
+                  "rule": "button-name",
+                  "impact": "critical",
+                  "summary": "Buttons must have discernible text",
+                  "target": [
+                    "#revealed"
+                  ],
+                  "html": "<button id=\"revealed\" type=\"button\"></button>",
+                  "elementId": "revealed",
+                  "domId": "revealed",
+                  "wcag": [
+                    "4.1.2"
+                  ]
+                }
+              ],
+              "incomplete": [],
+              "aria": "- main:\n  - heading \"Accessibility fixture\" [level=1]\n  - paragraph: Confirm changes\n  - button \"Confirm changes\"\n  - button",
+              "runtimeErrors": []
+            },
+            "checks": [
+              {
+                "name": "source-syntax",
+                "passed": true,
+                "evidence": "The staged source parses within the supported source contract."
+              },
+              {
+                "name": "scan-parity",
+                "passed": true,
+                "evidence": "145.0.7632.6 / axe 4.11.1"
+              },
+              {
+                "name": "target-cleared",
+                "passed": true,
+                "evidence": "button-name at command"
+              },
+              {
+                "name": "no-new-violations",
+                "passed": false,
+                "evidence": "1 new axe violations."
+              },
+              {
+                "name": "protected-elements",
+                "passed": true,
+                "evidence": "Declared elements retain visibility, text, disabled state and tab order membership."
+              },
+              {
+                "name": "browser-errors",
+                "passed": true,
+                "evidence": "0 candidate and 0 baseline browser errors."
+              },
+              {
+                "name": "target-behavior",
+                "passed": true,
+                "evidence": "Computed name: Confirm changes. The button participates in tab order."
+              }
+            ],
+            "added": [
+              {
+                "id": "b7d281f605f0c30b4533a579",
+                "rule": "button-name",
+                "impact": "critical",
+                "summary": "Buttons must have discernible text",
+                "target": [
+                  "#revealed"
+                ],
+                "html": "<button id=\"revealed\" type=\"button\"></button>",
+                "elementId": "revealed",
+                "domId": "revealed",
+                "wcag": [
+                  "4.1.2"
+                ]
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "stage": "inspect",
+            "input": "blocked-new-rule-heldout/",
+            "outcome": "completed",
+            "ms": 6
+          },
+          {
+            "stage": "audit",
+            "input": "/ default",
+            "outcome": "completed",
+            "ms": 1763
+          },
+          {
+            "stage": "map",
+            "input": "1 findings",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "plan",
+            "input": "1 registry proposals",
+            "outcome": "completed",
+            "ms": 0
+          },
+          {
+            "stage": "stage",
+            "input": "name-button 13bc5ba21cba6fb26a5d1c65",
+            "outcome": "completed",
+            "ms": 25
+          },
+          {
+            "stage": "verify",
+            "input": "f0d43c7b3d8f189b9cc2d1ad",
+            "outcome": "completed",
+            "ms": 1475
+          },
+          {
+            "stage": "review",
+            "input": "1 candidate outcomes",
+            "outcome": "completed",
+            "ms": 0
+          }
+        ],
+        "planner": "deterministic",
+        "plannerNote": "Rule registry order.",
+        "manualEvidence": [],
+        "sourceWarnings": [],
+        "decisions": {}
+      },
+      "elapsedMs": 3476
+    }
+  ]
+}
