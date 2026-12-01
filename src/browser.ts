@@ -6,11 +6,12 @@ import type { Check, Finding, Route, Scan } from './model.ts';
 import type { Plan } from './repairs.ts';
 import { sha } from './workspace.ts';
 
-const origin = 'http://127.0.0.1:1';
+const origin = 'http://127.0.0.1:49152';
 const axeTags = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'];
 
 export function launchBrowser() {
-  return chromium.launch({ channel: 'chromium', timeout: 9_000, chromiumSandbox: process.env.A11Y_TRUSTED_CONTAINER !== '1' });
+  return chromium.launch({ timeout: 9_000,
+    chromiumSandbox: process.env.A11Y_TRUSTED_CONTAINER !== '1' && process.env.A11Y_FIRST_PARTY_FIXTURES !== '1' });
 }
 const wcag: Record<string, string[]> = {
   label: ['1.3.1', '4.1.2'], 'button-name': ['4.1.2'], 'aria-command-name': ['4.1.2'],
